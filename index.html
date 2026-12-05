@@ -1,0 +1,617 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Greenwood Auto Center | Precision Digital Presence &amp; Web Design Pitch</title>
+  <meta name="description" content="Pitch-ready, high-converting sample website for Greenwood Auto Center featuring local asset hosting, built-in anti-spam honeypot security, one-tap Call Now conversion, and SEO readiness." />
+
+  <!-- Open Graph Preview Tags -->
+  <meta property="og:title" content="Greenwood Auto Center — Precision Digital Presence" />
+  <meta property="og:description" content="Built to turn local drivers into booked bay appointments with blazing local speed, anti-spam security, and mobile-first conversion." />
+  <meta property="og:type" content="website" />
+
+  <!-- Custom Inline SVG Favicon (Gear + Wrench + Shield) -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230F1115'/%3E%3Cpath d='M32 8L52 16V30C52 43.5 43.2 54.4 32 58C20.8 54.4 12 43.5 12 30V16L32 8Z' fill='%231C2026' stroke='%23E63946' stroke-width='3'/%3E%3Cpath d='M39.5 22.5a7 7 0 0 0-8.9 8.9l-8.4 8.4a2.2 2.2 0 1 0 3.1 3.1l8.4-8.4a7 7 0 0 0 8.9-8.9l-3.6 3.6-3.1-3.1 3.6-3.6Z' fill='%23F59E0B'/%3E%3C/svg%3E" />
+
+  <link rel="stylesheet" href="./styles.css" />
+
+  <!-- AutoRepair JSON-LD Schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "AutoRepair",
+    "name": "Greenwood Auto Center",
+    "description": "Full-service automotive repair, diagnostics, and preventative maintenance. Sample pitch build ready for shop customization.",
+    "telephone": "+1-555-019-2834",
+    "email": "youremailhere@gmail.ca",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "123 Greenwood Ave",
+      "addressLocality": "Sample City",
+      "addressRegion": "ON",
+      "postalCode": "A1B 2C3",
+      "addressCountry": "CA"
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+        "opens": "08:00",
+        "closes": "18:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": "Saturday",
+        "opens": "09:00",
+        "closes": "15:00"
+      }
+    ],
+    "priceRange": "$$"
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Persistent Sticky Header -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <!-- Left: Brand Emblem & Wordmark -->
+      <a href="#top" class="brand" aria-label="Greenwood Auto Center Home">
+        <svg class="brand-emblem" width="38" height="38" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+          <rect width="64" height="64" rx="14" fill="#1C2026" stroke="rgba(255,255,255,0.14)" stroke-width="2" />
+          <path d="M32 10L50 17.5V30.5C50 42.8 42.1 52.8 32 56C21.9 52.8 14 42.8 14 30.5V17.5L32 10Z" fill="#0F1115" stroke="#E63946" stroke-width="2.5" />
+          <path d="M39.5 22.5a7 7 0 0 0-8.9 8.9l-8.4 8.4a2.2 2.2 0 1 0 3.1 3.1l8.4-8.4a7 7 0 0 0 8.9-8.9l-3.6 3.6-3.1-3.1 3.6-3.6Z" fill="#F59E0B" />
+        </svg>
+        <div class="brand-text">
+          <span class="brand-name">Greenwood Auto Center</span>
+          <span class="brand-sub">Precision Pitch Build</span>
+        </div>
+      </a>
+
+      <!-- Center-Left: Live Shop Status & Sample Hours -->
+      <div class="status-badge" aria-label="Sample Shop Hours">
+        <span class="status-pill">
+          <span class="pulse-dot" aria-hidden="true"></span>
+          <span>OPEN NOW (SAMPLE HOURS)</span>
+        </span>
+        <span class="status-hours">MON–FRI: 8:00 AM – 6:00 PM | SAT: 9:00 AM – 3:00 PM</span>
+      </div>
+
+      <!-- Center-Right: Desktop Navigation -->
+      <nav class="desktop-nav" aria-label="Primary Navigation">
+        <a href="#benefits">Website Benefits</a>
+        <a href="#about">About the Build</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <!-- Right: Call Now CTA + Sample Email -->
+      <div class="header-actions">
+        <a href="mailto:youremailhere@gmail.ca" class="header-email" title="Sample shop email">youremailhere@gmail.ca</a>
+        <a href="tel:+15550192834" class="btn btn-primary btn-sm">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+          </svg>
+          <span>Call Now: (555) 019-2834</span>
+        </a>
+      </div>
+
+      <!-- Mobile Menu Toggle -->
+      <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-expanded="false" aria-controls="mobileDrawer" aria-label="Open navigation menu">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+    </div>
+
+    <!-- Mobile Collapsible Drawer -->
+    <div class="mobile-drawer" id="mobileDrawer" hidden>
+      <div class="mobile-drawer-inner">
+        <div class="mobile-status">
+          <span class="status-pill">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span>OPEN NOW (SAMPLE HOURS)</span>
+          </span>
+          <p class="mobile-hours">MON–FRI: 8:00 AM – 6:00 PM | SAT: 9:00 AM – 3:00 PM</p>
+        </div>
+        <nav class="mobile-nav" aria-label="Mobile Navigation">
+          <a href="#benefits">Website Benefits</a>
+          <a href="#about">About the Build</a>
+          <a href="#reviews">Reviews</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <div class="mobile-cta-stack">
+          <a href="tel:+15550192834" class="btn btn-primary btn-full">Call Now: (555) 019-2834</a>
+          <a href="mailto:youremailhere@gmail.ca" class="mobile-email">youremailhere@gmail.ca</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Section 1: Full-Viewport Hero -->
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="hero-media">
+        <img
+          src="./assets/images/hero-garage.jpg"
+          alt="Technician working inside a clean, modern automotive repair bay"
+          width="1600"
+          height="1067"
+          class="hero-bg-img"
+        />
+        <div class="hero-overlay" aria-hidden="true"></div>
+      </div>
+
+      <div class="container hero-content">
+        <div class="hero-eyebrow reveal">
+          <span class="eyebrow-tag">Custom Pitch Preview</span>
+          <span class="eyebrow-divider" aria-hidden="true">•</span>
+          <span>100% Local Assets &amp; Anti-Spam Ready</span>
+        </div>
+
+        <h1 id="hero-heading" class="hero-title reveal">
+          Precision Digital Presence for <span class="text-accent">Greenwood Auto Center</span>.
+        </h1>
+
+        <p class="hero-subtitle reveal">
+          <em>(This text will be replaced with the text and details you desire — such as your shop's story, certified specialties, and neighborhood reputation).</em> Built to turn local drivers into booked bay appointments.
+        </p>
+
+        <div class="hero-ctas reveal">
+          <a href="tel:+15550192834" class="btn btn-primary btn-lg">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+            </svg>
+            <span>Call Now: (555) 019-2834</span>
+          </a>
+          <a href="#benefits" class="btn btn-secondary btn-lg">
+            <span>See Why This Site Wins</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M5 12h14"/><path d="m12 5 7 7-7 7"/>
+            </svg>
+          </a>
+        </div>
+
+        <!-- Trust Strip -->
+        <div class="trust-strip reveal" aria-label="Sample Trust Badges">
+          <div class="trust-item">
+            <span class="trust-icon" aria-hidden="true">✓</span>
+            <span>Red Seal Certified <small>(Sample Badge)</small></span>
+          </div>
+          <div class="trust-item">
+            <span class="trust-icon" aria-hidden="true">✓</span>
+            <span>Warranty Approved <small>(Sample Badge)</small></span>
+          </div>
+          <div class="trust-item">
+            <span class="trust-icon" aria-hidden="true">★</span>
+            <span>4.9★ Local Rating <small>(Sample Badge)</small></span>
+          </div>
+          <div class="trust-item">
+            <span class="trust-icon" aria-hidden="true">⚡</span>
+            <span>Same-Day Diagnostics <small>(Sample Badge)</small></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Performance Metrics Bar -->
+    <section class="metrics-bar" aria-label="Technical Build Highlights">
+      <div class="container metrics-grid">
+        <div class="metric-card reveal">
+          <span class="metric-value" data-count="100" data-suffix="%">100%</span>
+          <span class="metric-label">Local Asset Hosting (Zero CDN Failures)</span>
+        </div>
+        <div class="metric-card reveal">
+          <span class="metric-value" data-count="0" data-suffix="">0</span>
+          <span class="metric-label">Copyright Risk (Royalty-Free Pexels)</span>
+        </div>
+        <div class="metric-card reveal">
+          <span class="metric-value" data-count="1" data-suffix="-Tap">1-Tap</span>
+          <span class="metric-label">Mobile Call Conversion in Sticky Header</span>
+        </div>
+        <div class="metric-card reveal">
+          <span class="metric-value" data-count="24" data-suffix="/7">24/7</span>
+          <span class="metric-label">Automated Honeypot Bot Protection</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: Interactive "Why This Website" Showcase -->
+    <section class="section section-light" id="benefits" aria-labelledby="benefits-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">Technical &amp; Business Advantage</span>
+          <h2 id="benefits-heading" class="section-title">Why This Website Outperforms Standard Auto Shop Templates</h2>
+          <p class="section-lead">
+            Every element in this build is engineered for speed, security, legal peace of mind, and converting local searches into phone calls for <strong>Greenwood Auto Center</strong>.
+          </p>
+        </div>
+
+        <div class="benefits-grid">
+          <!-- Card 1 -->
+          <article class="benefit-card reveal">
+            <div class="benefit-media">
+              <img
+                src="./assets/images/service-detail.jpg"
+                alt="Close-up of precision automotive engine service in a workshop"
+                width="1200"
+                height="968"
+                loading="lazy"
+              />
+              <span class="benefit-tag">01 • Licensing</span>
+            </div>
+            <div class="benefit-body">
+              <h3>Zero-Cost, 100% Licensed Pexels Photography</h3>
+              <p>Unlike stock sites that risk copyright fines, every photo here is sourced from Pexels—free, high-resolution, and completely non-copyrighted, ready to swap with real photos of your bays.</p>
+            </div>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="benefit-card benefit-card-icon reveal">
+            <div class="benefit-icon-box" aria-hidden="true">
+              <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#E63946" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                <path d="m9 12 2 2 4-4" stroke="#F59E0B" stroke-width="2.2"/>
+              </svg>
+              <span class="benefit-tag">02 • Security</span>
+            </div>
+            <div class="benefit-body">
+              <h3>Built-In Anti-Spam Honeypot Security</h3>
+              <p>This website is engineered to be more secure and automatically block bot spam using an invisible honeypot trap—keeping your inbox clean without annoying CAPTCHAs.</p>
+            </div>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="benefit-card reveal">
+            <div class="benefit-media">
+              <img
+                src="./assets/images/mechanic-precision.jpg"
+                alt="Mechanic performing precision automotive inspection"
+                width="1200"
+                height="800"
+                loading="lazy"
+              />
+              <span class="benefit-tag">03 • Conversion</span>
+            </div>
+            <div class="benefit-body">
+              <h3>Direct One-Tap 'Call Now' Conversion</h3>
+              <p>Mobile visitors can tap 'Call Now' from the sticky header at any second to dial (555) 019-2834 directly—turning urgent roadside or repair searches into immediate phone calls.</p>
+            </div>
+          </article>
+
+          <!-- Card 4 -->
+          <article class="benefit-card reveal">
+            <div class="benefit-media">
+              <img
+                src="./assets/images/service-diagnostics.jpg"
+                alt="Automotive computer diagnostics and engine bay testing"
+                width="1200"
+                height="749"
+                loading="lazy"
+              />
+              <span class="benefit-tag">04 • Performance</span>
+            </div>
+            <div class="benefit-body">
+              <h3>Blazing Speed &amp; Local Asset Hosting</h3>
+              <p>All fonts and images are hosted locally inside your project folder—meaning zero broken external links, instant page loads, and higher Google search rankings.</p>
+            </div>
+          </article>
+
+          <!-- Card 5 -->
+          <article class="benefit-card reveal">
+            <div class="benefit-media">
+              <img
+                src="./assets/images/workshop-bay.jpg"
+                alt="Organized automotive service bay with vehicle on lift"
+                width="1200"
+                height="800"
+                loading="lazy"
+              />
+              <span class="benefit-tag">05 • Flexibility</span>
+            </div>
+            <div class="benefit-body">
+              <h3>Custom Copy &amp; Service Flexibility</h3>
+              <p><em>(This text will be replaced with the text and details you desire)</em>—whether you specialize in brake repairs, diagnostics, oil changes, or full fleet maintenance, every block adapts to your exact services.</p>
+            </div>
+          </article>
+
+          <!-- Card 6 -->
+          <article class="benefit-card benefit-card-icon reveal">
+            <div class="benefit-icon-box" aria-hidden="true">
+              <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#F59E0B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="3" width="20" height="14" rx="2"/>
+                <path d="M8 21h8"/><path d="M12 17v4"/>
+                <path d="m7 9 3 3-3 3" stroke="#E63946" stroke-width="2"/>
+                <path d="M13 15h4" stroke="#E63946" stroke-width="2"/>
+              </svg>
+              <span class="benefit-tag">06 • Accessibility</span>
+            </div>
+            <div class="benefit-body">
+              <h3>Award-Worthy Mobile &amp; Desktop Design</h3>
+              <p>Designed to look like a flagship dealership site while remaining lightweight, accessible, and effortless for customers of any age to navigate.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Detailed Shop & Pitch Description Section -->
+    <section class="section section-dark" id="about" aria-labelledby="about-heading">
+      <div class="container split-layout">
+        <div class="split-media reveal">
+          <div class="media-frame">
+            <img
+              src="./assets/images/workshop-bay.jpg"
+              alt="Clean automotive workshop bay ready for service appointments"
+              width="1200"
+              height="800"
+              loading="lazy"
+            />
+            <div class="media-caption">
+              <span>Royalty-free Pexels photo — easily replaced with your real shop bays</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="split-content reveal">
+          <span class="section-kicker">About the Build</span>
+          <h2 id="about-heading" class="section-title">Built Around How Drivers Actually Choose a Mechanic</h2>
+
+          <p class="pitch-callout-lead">
+            <strong>(This text will be replaced with the text and details you desire)</strong>
+          </p>
+          <p class="split-copy">
+            When a driver's check-engine light comes on or they need brakes before a trip, they don't want to hunt through slow, cluttered menus. This layout guides visitors to <strong>Greenwood Auto Center</strong> in seconds: they see your open status and hours pinned at the top of the screen, browse your core services with confidence, verify your reputation through Google reviews, and either tap to call or send an inquiry without fighting a CAPTCHA.
+          </p>
+
+          <div class="checklist-box">
+            <div class="checklist-header">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#F59E0B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/>
+              </svg>
+              <h3>Owner's Customization Checklist (Swapped at Launch)</h3>
+            </div>
+            <ul class="checklist-items">
+              <li>Real shop hours &amp; holiday schedule</li>
+              <li>Real street address &amp; interactive map pin</li>
+              <li>Direct shop phone number (<code>(555) 019-2834</code> → your real line)</li>
+              <li>Custom business email (<code>youremailhere@gmail.ca</code> → your real domain or inbox)</li>
+              <li>Real photos of your bays, equipment, and technicians (or keep the free Pexels photos)</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Social Proof & Customer Reviews -->
+    <section class="section section-light" id="reviews" aria-labelledby="reviews-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">Social Proof</span>
+          <h2 id="reviews-heading" class="section-title">
+            Trusted by Drivers in the Community
+            <span class="title-sub">(Sample Layout — Ready for Your Real Google Reviews)</span>
+          </h2>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="review-card reveal">
+            <div class="review-top">
+              <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+              <span class="review-badge">Sample Review Card — Connects to Your Real Google Business Reviews</span>
+            </div>
+            <blockquote>
+              “Honest diagnostics and zero upsell pressure. They showed me the worn brake pads on the lift, gave me a clear quote up front, and had my car back the same afternoon.”
+            </blockquote>
+            <footer class="review-author">
+              <strong>Marcus T.</strong>
+              <span>Brake &amp; Rotor Service</span>
+            </footer>
+          </article>
+
+          <article class="review-card reveal">
+            <div class="review-top">
+              <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+              <span class="review-badge">Sample Review Card — Connects to Your Real Google Business Reviews</span>
+            </div>
+            <blockquote>
+              “Best turnaround in town. My check-engine light came on before work, I tapped Call Now from my phone, and they got me in for a scan the very next morning.”
+            </blockquote>
+            <footer class="review-author">
+              <strong>Elena R.</strong>
+              <span>Engine Diagnostics</span>
+            </footer>
+          </article>
+
+          <article class="review-card reveal">
+            <div class="review-top">
+              <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+              <span class="review-badge">Sample Review Card — Connects to Your Real Google Business Reviews</span>
+            </div>
+            <blockquote>
+              “Fair pricing and crystal-clear communication. No surprise fees on the invoice—just solid mechanical work and friendly people at the desk.”
+            </blockquote>
+            <footer class="review-author">
+              <strong>David K.</strong>
+              <span>Scheduled Maintenance</span>
+            </footer>
+          </article>
+
+          <article class="review-card reveal">
+            <div class="review-top">
+              <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+              <span class="review-badge">Sample Review Card — Connects to Your Real Google Business Reviews</span>
+            </div>
+            <blockquote>
+              “We bring all three of our family vehicles here. They tell you what needs fixing now and what can safely wait until next season.”
+            </blockquote>
+            <footer class="review-author">
+              <strong>Sarah M.</strong>
+              <span>Suspension &amp; Alignment</span>
+            </footer>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: Contact Us & Live Honeypot Demonstration -->
+    <section class="section section-dark" id="contact" aria-labelledby="contact-heading">
+      <div class="container contact-grid">
+        <!-- Left Column: Direct Connection Pitch -->
+        <div class="contact-info reveal">
+          <span class="section-kicker">Direct Customer Connection</span>
+          <h2 id="contact-heading" class="section-title">Ready to Turn Visitors Into Booked Appointments</h2>
+
+          <p class="contact-pitch-note">
+            This button can connect directly to your shop's phone number, and you can add any other information like an email, street address, or booking link.
+          </p>
+
+          <div class="contact-cta-group">
+            <a href="tel:+15550192834" class="btn btn-primary btn-lg">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+              </svg>
+              <span>Call Now: (555) 019-2834</span>
+            </a>
+          </div>
+
+          <div class="contact-details-card">
+            <div class="detail-row">
+              <span class="detail-label">Sample Email</span>
+              <div class="detail-value-row">
+                <a href="mailto:youremailhere@gmail.ca" class="detail-link">youremailhere@gmail.ca</a>
+                <button type="button" class="btn-copy" id="copyEmailBtn" data-email="youremailhere@gmail.ca" aria-label="Copy sample email address">
+                  Copy Email
+                </button>
+              </div>
+            </div>
+
+            <div class="detail-row">
+              <span class="detail-label">Sample Location</span>
+              <p class="detail-value">123 Greenwood Ave, Sample City — <em>Replace with your exact address</em></p>
+            </div>
+
+            <div class="detail-row">
+              <span class="detail-label">Sample Hours</span>
+              <p class="detail-value">Mon–Fri: 8:00 AM – 6:00 PM &nbsp;|&nbsp; Sat: 9:00 AM – 3:00 PM &nbsp;|&nbsp; Sun: Closed</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Column: Interactive Contact Form + Honeypot Demo -->
+        <div class="contact-form-wrap reveal">
+          <div class="form-card">
+            <div class="form-card-header">
+              <h3>Request an Appointment <span class="badge-secure">Honeypot Protected</span></h3>
+              <button type="button" class="btn-demo-toggle" id="testSpamBtn" title="Simulate a spam bot filling the hidden honeypot field">
+                Test Anti-Spam Demo
+              </button>
+            </div>
+
+            <form id="contactForm" novalidate>
+              <!-- Invisible Anti-Spam Honeypot Field (Human visitors never see this) -->
+              <div class="hp-field" aria-hidden="true">
+                <label for="website_url">Leave this field blank</label>
+                <input type="text" id="website_url" name="website_url" tabindex="-1" autocomplete="off" />
+              </div>
+
+              <div class="form-group">
+                <label for="customerName">Full Name <span aria-hidden="true">*</span></label>
+                <input type="text" id="customerName" name="customerName" placeholder="e.g., Alex Johnson" required autocomplete="name" />
+                <span class="field-error" id="customerNameError" role="alert"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="customerEmail">Email Address <span aria-hidden="true">*</span></label>
+                <input type="email" id="customerEmail" name="customerEmail" placeholder="you@example.com" required autocomplete="email" />
+                <span class="field-error" id="customerEmailError" role="alert"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="vehicleInfo">Vehicle Make / Model / Year <span aria-hidden="true">*</span></label>
+                <input type="text" id="vehicleInfo" name="vehicleInfo" placeholder="e.g., 2019 Honda Civic" required />
+                <span class="field-error" id="vehicleInfoError" role="alert"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="serviceMessage">Service Needed / Message <span aria-hidden="true">*</span></label>
+                <textarea id="serviceMessage" name="serviceMessage" rows="3" placeholder="Tell us what your vehicle needs..." required></textarea>
+                <span class="field-error" id="serviceMessageError" role="alert"></span>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-full btn-lg">
+                Send Inquiry
+              </button>
+
+              <div class="form-feedback" id="formFeedback" role="status" aria-live="polite" hidden></div>
+            </form>
+          </div>
+
+          <div class="honeypot-explainer">
+            <p>
+              <strong>🛡️ How the Honeypot Works:</strong> Right inside this form is an invisible trap field that human visitors never see. Automated spam bots fill out every field they detect—instantly triggering our script to block the spam before it ever reaches <code>youremailhere@gmail.ca</code>.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Section 6: Comprehensive Page Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#top" class="brand" aria-label="Greenwood Auto Center">
+          <svg class="brand-emblem" width="34" height="34" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+            <rect width="64" height="64" rx="14" fill="#1C2026" stroke="rgba(255,255,255,0.14)" stroke-width="2" />
+            <path d="M32 10L50 17.5V30.5C50 42.8 42.1 52.8 32 56C21.9 52.8 14 42.8 14 30.5V17.5L32 10Z" fill="#0F1115" stroke="#E63946" stroke-width="2.5" />
+            <path d="M39.5 22.5a7 7 0 0 0-8.9 8.9l-8.4 8.4a2.2 2.2 0 1 0 3.1 3.1l8.4-8.4a7 7 0 0 0 8.9-8.9l-3.6 3.6-3.1-3.1 3.6-3.6Z" fill="#F59E0B" />
+          </svg>
+          <span class="brand-name">Greenwood Auto Center</span>
+        </a>
+        <p class="footer-tagline">
+          Precision automotive care backed by a fast, secure, mobile-first digital presence.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#benefits">Website Benefits</a></li>
+          <li><a href="#about">About the Build</a></li>
+          <li><a href="#reviews">Reviews</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Sample Shop Hours</h4>
+        <ul>
+          <li>Mon–Fri: 8:00 AM – 6:00 PM</li>
+          <li>Sat: 9:00 AM – 3:00 PM</li>
+          <li>Sun: Closed</li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Sample Contact</h4>
+        <ul>
+          <li><a href="tel:+15550192834">(555) 019-2834</a></li>
+          <li><a href="mailto:youremailhere@gmail.ca">youremailhere@gmail.ca</a></li>
+          <li>123 Greenwood Ave, Sample City</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>Sample Website Pitch Build for Greenwood Auto Center • All placeholder text &amp; contact info customizable upon launch.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./script.js" defer></script>
+</body>
+</html>
