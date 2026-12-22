@@ -20,7 +20,7 @@
   <meta name="twitter:image" content="https://amarival.github.io/greenwood-auto-center-prevew/assets/images/hero-garage.jpg" />
 
   <link rel="icon" type="image/svg+xml" href="./assets/images/favicon.svg" />
-  <link rel="stylesheet" href="./styles.css?v=20261222d" />
+  <link rel="stylesheet" href="./styles.css?v=20261222e" />
 
   <script type="application/ld+json">
   {
@@ -86,13 +86,14 @@
   </script>
 </head>
 <body>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
   <a class="skip-link" href="#main-content">Skip to main content</a>
 
   <header class="site-header" id="siteHeader">
     <div class="container header-inner">
       <a href="#top" class="brand" aria-label="Greenwood Auto Center Home">
         <svg class="brand-emblem" width="40" height="40" viewBox="0 0 64 64" fill="none" aria-hidden="true">
-          <rect width="64" height="64" rx="14" fill="#131A26" stroke="rgba(255,255,255,0.16)" stroke-width="2" />
+          <rect width="64" height="64" rx="14" fill="#131A26" stroke="rgba(255,255,255,0.2)" stroke-width="2" />
           <path d="M32 9L51 17V30.5C51 43.2 42.6 53.4 32 56.8C21.4 53.4 13 43.2 13 30.5V17L32 9Z" fill="#0B1220" stroke="#EF4444" stroke-width="2.6" />
           <path d="M39.5 22.5a7 7 0 0 0-8.9 8.9l-8.4 8.4a2.2 2.2 0 1 0 3.1 3.1l8.4-8.4a7 7 0 0 0 8.9-8.9l-3.6 3.6-3.1-3.1 3.6-3.6Z" fill="#F59E0B" />
         </svg>
@@ -113,7 +114,7 @@
             </svg>
           </button>
           <div class="dropdown-menu" id="learnMoreMenu" hidden>
-            <a href="#packages">Service Highlights &amp; Pricing</a>
+            <a href="#packages">Featured Offers &amp; Pricing</a>
             <a href="#reviews">Google Reviews Preview</a>
             <a href="#faq">Common Questions</a>
             <a href="./contact.html">Dedicated Contact Page</a>
@@ -125,7 +126,7 @@
       </nav>
 
       <div class="header-actions">
-        <a href="#contact" class="btn btn-primary btn-sm">
+        <a href="#contact" class="btn btn-primary btn-sm btn-pop">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
           </svg>
@@ -145,13 +146,13 @@
         <nav class="mobile-nav" aria-label="Mobile Navigation">
           <a href="#services">Services Preview</a>
           <a href="#security">Security, Honeypots &amp; Code</a>
-          <a href="#packages">Service Highlights &amp; Pricing</a>
+          <a href="#packages">Featured Offers &amp; Pricing</a>
           <a href="#reviews">Google Reviews Preview</a>
           <a href="#faq">Common Questions</a>
-          <a href="#contact">Contact &amp; Spam-Blocker Demo</a>
+          <a href="./contact.html">Dedicated Contact Page</a>
         </nav>
         <div class="mobile-cta-stack">
-          <a href="#contact" class="btn btn-primary btn-full">Your Shop Phone Button Goes Here</a>
+          <a href="#contact" class="btn btn-primary btn-full btn-pop">Your Shop Phone Button Goes Here</a>
           <p class="mobile-preview-note">Preview build — real hours, phone, email &amp; map pin are added before launch.</p>
         </div>
       </div>
@@ -159,7 +160,7 @@
   </header>
 
   <main id="main-content">
-    <!-- Section 1: Full-Bleed Animated Hero -->
+    <!-- Section 1: Full-Bleed Kinetic Hero -->
     <section class="hero" id="top" aria-labelledby="hero-heading">
       <div class="hero-media" aria-hidden="true">
         <img
@@ -171,312 +172,421 @@
           class="hero-bg-img"
         />
         <div class="hero-scrim"></div>
+        <div class="hero-grid-overlay"></div>
+        <div class="hero-flare"></div>
       </div>
 
       <div class="container hero-content">
         <div class="hero-eyebrow reveal">
-          <span class="eyebrow-dot" aria-hidden="true"></span>
-          <span>Live Sample Preview for Greenwood Auto Center</span>
+          <span class="eyebrow-pulse" aria-hidden="true"></span>
+          <span>Live Flagship Preview • Greenwood Auto Center</span>
         </div>
 
         <h1 id="hero-heading" class="hero-title reveal">
-          A Fast, Sturdy Website Built for <span class="text-accent">Greenwood Auto Center</span>
+          High-Impact Web Engineering for <span class="text-gradient">Greenwood Auto Center</span>
         </h1>
 
         <p class="hero-subtitle reveal">
-          This text will be replaced with the service or product description you desire—highlighting your shop's specialty repairs, honest diagnostics, and neighborhood story. Your finished website will also include built-in <strong>honeypots</strong>, <strong>spam blockers</strong>, and <strong>sturdy custom code</strong> engineered for instant mobile loading.
+          This text will be replaced with the service or product description you desire—spotlighting your shop's specialty repairs, honest diagnostics, and neighborhood reputation. Your finished website will also include built-in <strong>honeypots</strong>, <strong>spam blockers</strong>, and <strong>sturdy custom code</strong> built for instant mobile speed.
         </p>
 
         <div class="hero-ctas reveal">
-          <a href="#contact" class="btn btn-primary btn-lg">
-            <span>Try the Live Spam-Blocker Demo</span>
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <a href="#contact" class="btn btn-primary btn-lg btn-pop">
+            <span>Try the Live Spam-Blocker Lab</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <path d="M5 12h14" /><path d="m12 5 7 7-7 7" />
             </svg>
           </a>
-          <a href="#services" class="btn btn-secondary btn-lg">
-            <span>Explore Preview Layout</span>
+          <a href="#services" class="btn btn-glass btn-lg btn-pop">
+            <span>Explore Interactive Layout</span>
           </a>
         </div>
 
-        <div class="trust-strip reveal" aria-label="Customizable Shop Highlights">
-          <div class="trust-pill">
-            <span class="trust-icon" aria-hidden="true">🛡️</span>
-            <span>Honeypots &amp; Spam Blockers Built In</span>
-          </div>
-          <div class="trust-pill">
-            <span class="trust-icon" aria-hidden="true">⚡</span>
-            <span>100% Local Assets &amp; Sturdy Code</span>
-          </div>
-          <div class="trust-pill">
-            <span class="trust-icon" aria-hidden="true">📞</span>
-            <span>One-Tap Mobile Call &amp; Directions Ready</span>
-          </div>
-          <div class="trust-pill">
-            <span class="trust-icon" aria-hidden="true">✓</span>
-            <span>Your Real Certifications &amp; Warranty Go Here</span>
-          </div>
+        <div class="hero-highlights reveal" aria-label="Key Built-In Highlights">
+          <div class="hero-chip"><span class="chip-dot chip-red" aria-hidden="true"></span>Honeypots &amp; Spam Blockers Built In</div>
+          <div class="hero-chip"><span class="chip-dot chip-amber" aria-hidden="true"></span>100% Local Assets &amp; Sturdy Code</div>
+          <div class="hero-chip"><span class="chip-dot chip-emerald" aria-hidden="true"></span>One-Tap Mobile Call &amp; Maps Ready</div>
         </div>
       </div>
     </section>
 
-    <!-- Section 2: Engineering Metrics Bar (Dark Atmospheric Surface) -->
-    <section class="metrics-band" aria-label="Built-In Engineering Highlights">
-      <div class="container metrics-grid">
-        <div class="metric-card reveal">
-          <span class="metric-value" data-count="100" data-suffix="%">100%</span>
-          <span class="metric-label">Self-Hosted Local Fonts &amp; Images (Zero External CDN Lag)</span>
-        </div>
-        <div class="metric-card reveal">
-          <span class="metric-value" data-count="24" data-suffix="/7">24/7</span>
-          <span class="metric-label">Automated Honeypot Traps &amp; Spam Blockers</span>
-        </div>
-        <div class="metric-card reveal">
-          <span class="metric-value" data-count="0" data-suffix="">0</span>
-          <span class="metric-label">Bloated Page-Builder Plugins or Slow Templates</span>
-        </div>
-        <div class="metric-card reveal">
-          <span class="metric-value" data-count="1" data-suffix="-Tap">1-Tap</span>
-          <span class="metric-label">Mobile Call &amp; Google Maps Directions Conversion</span>
-        </div>
-      </div>
-    </section>
-
-    <!-- Section 3: Interactive Services Preview (Crisp High-Contrast Light Surface) -->
-    <section class="section section-light" id="services" aria-labelledby="services-heading">
+    <!-- Section 2: Floating Glass Engineering Bridge + Seamless Architectural Transition into Light -->
+    <section class="bridge-band" aria-label="Performance and Engineering Highlights">
       <div class="container">
-        <div class="section-header reveal">
-          <span class="section-kicker kicker-light">Interactive Service Showcase</span>
-          <h2 id="services-heading" class="section-title">Designed to Present Your Services Clearly on Any Screen</h2>
+        <div class="metrics-bridge reveal">
+          <div class="metric-tile spotlight-card">
+            <span class="metric-value" data-count="100" data-suffix="%">100%</span>
+            <span class="metric-title">Self-Hosted Local Speed</span>
+            <span class="metric-sub">Zero external CDN bottlenecks or slow third-party widgets.</span>
+          </div>
+          <div class="metric-tile spotlight-card">
+            <span class="metric-value" data-count="24" data-suffix="/7">24/7</span>
+            <span class="metric-title">Honeypot + Spam Blockers</span>
+            <span class="metric-sub">Silent invisible bot traps plus submit-time abuse guards.</span>
+          </div>
+          <div class="metric-tile spotlight-card">
+            <span class="metric-value" data-count="0" data-suffix="">0</span>
+            <span class="metric-title">Bloated Templates</span>
+            <span class="metric-sub">Sturdy hand-coded HTML, CSS, and JavaScript you own outright.</span>
+          </div>
+          <div class="metric-tile spotlight-card">
+            <span class="metric-value" data-count="1" data-suffix="-Tap">1-Tap</span>
+            <span class="metric-title">Call &amp; Map Conversion</span>
+            <span class="metric-sub">Built for drivers searching urgently from a phone screen.</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Seamless Curved Architectural Divider: Dark Obsidian -> Layered Pearl Blueprint -->
+      <div class="wave-divider wave-to-pearl" aria-hidden="true">
+        <svg viewBox="0 0 1440 110" preserveAspectRatio="none">
+          <path d="M0,18 C360,104 1040,4 1440,86 L1440,110 L0,110 Z" fill="url(#pearlGrad)" />
+          <path d="M0,18 C360,104 1040,4 1440,86" fill="none" stroke="url(#seamGlow)" stroke-width="2.5" />
+          <defs>
+            <linearGradient id="pearlGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+              <stop offset="0%" stop-color="#f1f5fb" />
+              <stop offset="50%" stop-color="#e8eef8" />
+              <stop offset="100%" stop-color="#f5f1eb" />
+            </linearGradient>
+            <linearGradient id="seamGlow" x1="0%" y1="0%" x2="100%" y2="0%">
+              <stop offset="0%" stop-color="rgba(239,68,68,0.1)" />
+              <stop offset="35%" stop-color="rgba(239,68,68,0.8)" />
+              <stop offset="70%" stop-color="rgba(245,158,11,0.85)" />
+              <stop offset="100%" stop-color="rgba(245,158,11,0.1)" />
+            </linearGradient>
+          </defs>
+        </svg>
+      </div>
+    </section>
+
+    <!-- Section 3: Asymmetric Magazine Bento Showcase (Layered Pearl-Blueprint Surface — Zero Duplicate Images) -->
+    <section class="section section-pearl" id="services" aria-labelledby="services-heading">
+      <div class="container">
+        <div class="section-split-header reveal">
+          <div>
+            <span class="section-kicker kicker-crimson">Interactive Service Showcase</span>
+            <h2 id="services-heading" class="section-title">Bold, High-Contrast Service Cards Built to Pop</h2>
+          </div>
           <p class="section-lead">
-            Every card below shows how your real automotive services will look once customized. This text will be replaced with the service or product description you desire, while keeping the same fast, high-contrast layout.
+            Every slot uses a unique local automotive photograph and interactive filtering. This text will be replaced with the service or product description you desire once you share your shop's lineup.
           </p>
         </div>
 
-        <!-- Balanced 4-pill single-row filter bar on desktop -->
-        <div class="filter-bar reveal" role="tablist" aria-label="Filter preview service categories">
-          <button type="button" class="filter-pill is-active" role="tab" aria-selected="true" data-filter="all">All Service Slots</button>
+        <!-- Animated Sliding-Thumb Pill Bar -->
+        <div class="filter-bar reveal" id="filterBar" role="tablist" aria-label="Filter preview service categories">
+          <span class="filter-thumb" id="filterThumb" aria-hidden="true"></span>
+          <button type="button" class="filter-pill is-active" role="tab" aria-selected="true" data-filter="all">All Services</button>
           <button type="button" class="filter-pill" role="tab" aria-selected="false" data-filter="brakes">Brakes &amp; Suspension</button>
-          <button type="button" class="filter-pill" role="tab" aria-selected="false" data-filter="diagnostics">Diagnostics &amp; Engine</button>
-          <button type="button" class="filter-pill" role="tab" aria-selected="false" data-filter="maintenance">Tires &amp; Maintenance</button>
+          <button type="button" class="filter-pill" role="tab" aria-selected="false" data-filter="tires">Tires &amp; Maintenance</button>
+          <button type="button" class="filter-pill" role="tab" aria-selected="false" data-filter="specialty">Wheels &amp; Specialty</button>
         </div>
 
-        <div class="bento-grid" id="servicesGrid">
-          <article class="service-card reveal" data-category="brakes">
-            <div class="card-media">
+        <!-- Asymmetric Magazine Bento Grid (3 Unique Photos — Zero Duplicates!) -->
+        <div class="magazine-bento" id="servicesGrid">
+          <article class="bento-hero-card reveal" data-category="brakes">
+            <div class="bento-img-wrap">
               <img
                 src="./assets/images/service-detail.jpg"
-                alt="Drilled automotive brake rotor, caliper, coilover, and torque wrench on a steel workbench"
+                alt="Drilled automotive brake rotor, performance caliper, coilover, and steel torque wrench on a workbench"
                 width="1152"
                 height="864"
                 loading="lazy"
                 decoding="async"
               />
-              <span class="card-tag">Slot 01 • Brakes &amp; Suspension</span>
+              <div class="bento-dark-scrim" aria-hidden="true"></div>
             </div>
-            <div class="card-body">
-              <h3>Brakes, Rotors &amp; Suspension Preview</h3>
-              <p>This text will be replaced with the service or product description you desire—such as brake inspections, rotor replacements, calipers, or steering and suspension work. Your finished site also includes honeypots, spam blockers, and sturdy custom code.</p>
-            </div>
-          </article>
-
-          <article class="service-card reveal" data-category="diagnostics">
-            <div class="card-media">
-              <img
-                src="./assets/images/workshop-bay.jpg"
-                alt="Modern two-lift automotive repair workshop with diagnostic equipment and organized tool cabinets"
-                width="1248"
-                height="832"
-                loading="lazy"
-                decoding="async"
-              />
-              <span class="card-tag">Slot 02 • Diagnostics &amp; Engine</span>
-            </div>
-            <div class="card-body">
-              <h3>Engine Diagnostics &amp; Repair Preview</h3>
-              <p>This text will be replaced with the service or product description you desire—covering check-engine light scanning, electrical troubleshooting, and mechanical repairs tailored to the vehicles your shop services.</p>
+            <div class="bento-overlay-body">
+              <span class="pill-badge pill-badge-amber">Featured Slot 01 • Brakes &amp; Suspension</span>
+              <h3>Brakes, Rotors, Calipers &amp; Suspension</h3>
+              <p>This text will be replaced with the service or product description you desire—highlighting your shop's brake inspections, steering repairs, and parts quality. Your finished site also includes honeypots, spam blockers, and sturdy custom code.</p>
+              <a href="#contact" class="btn btn-primary btn-sm btn-pop">Customize This Service Slot</a>
             </div>
           </article>
 
-          <article class="service-card reveal" data-category="maintenance">
-            <div class="card-media">
-              <img
-                src="./assets/images/service-diagnostics.jpg"
-                alt="Close-up of hands checking vehicle tire pressure with a calibrated gauge in a service bay"
-                width="1200"
-                height="749"
-                loading="lazy"
-                decoding="async"
-              />
-              <span class="card-tag">Slot 03 • Tires &amp; Maintenance</span>
-            </div>
-            <div class="card-body">
-              <h3>Seasonal Tires, Fluids &amp; Inspections Preview</h3>
-              <p>This text will be replaced with the service or product description you desire—such as oil changes, seasonal tire swaps, alignments, safety inspections, and preventative maintenance schedules.</p>
-            </div>
-          </article>
-
-          <article class="service-card reveal" data-category="brakes">
-            <div class="card-media">
-              <img
-                src="./assets/images/mechanic-precision.jpg"
-                alt="Close-up of a polished alloy automotive wheel and lug assembly"
-                width="1200"
-                height="800"
-                loading="lazy"
-                decoding="async"
-              />
-              <span class="card-tag">Slot 04 • Specialty &amp; Fleet Care</span>
-            </div>
-            <div class="card-body">
-              <h3>Specialty Work &amp; Custom Offerings Preview</h3>
-              <p>This text will be replaced with the service or product description you desire—whether you offer commercial fleet maintenance, rust protection, exhaust work, or custom upgrades. Swap in your real shop photos anytime.</p>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- Section 4: Security, Spam Blockers & Sturdy Code Spotlight (Atmospheric Dark Cobalt) -->
-    <section class="section section-cobalt" id="security" aria-labelledby="security-heading">
-      <div class="cobalt-orb cobalt-orb-1" aria-hidden="true"></div>
-      <div class="cobalt-orb cobalt-orb-2" aria-hidden="true"></div>
-
-      <div class="container split-layout">
-        <div class="split-content reveal">
-          <span class="section-kicker kicker-dark">Under the Hood • Security &amp; Craft</span>
-          <h2 id="security-heading" class="section-title">Honeypots, Spam Blockers &amp; Sturdy Custom Code Included</h2>
-          <p class="split-lead">
-            Most auto shop websites rely on bloated templates that break, load slowly on cellular connections, and flood your inbox with bot spam. This website is hand-coded from scratch for <strong>Greenwood Auto Center</strong>.
-          </p>
-
-          <div class="feature-stack">
-            <div class="feature-row">
-              <div class="feature-icon" aria-hidden="true">🛡️</div>
-              <div>
-                <h3>Autofill-Safe Honeypot &amp; Spam Blockers</h3>
-                <p>Invisible bot-trap fields paired with a minimum submit-time guard stop automated junk inquiries before they reach your inbox—without frustrating real drivers.</p>
+          <div class="bento-side-stack">
+            <article class="bento-side-card reveal" data-category="tires">
+              <div class="side-card-img">
+                <img
+                  src="./assets/images/service-diagnostics.jpg"
+                  alt="Hands inspecting vehicle tire pressure with a calibrated gauge in a repair bay"
+                  width="1200"
+                  height="749"
+                  loading="lazy"
+                  decoding="async"
+                />
               </div>
-            </div>
-            <div class="feature-row">
-              <div class="feature-icon" aria-hidden="true">⚙️</div>
-              <div>
-                <h3>Sturdy, Zero-Plugin Custom Code</h3>
-                <p>Pure semantic HTML5, modern CSS3, and lightweight JavaScript with strict Cloudflare security headers (<code>_headers</code>) and zero third-party plugin vulnerabilities.</p>
+              <div class="side-card-body">
+                <span class="pill-badge pill-badge-crimson">Slot 02 • Tires &amp; Maintenance</span>
+                <h3>Seasonal Tires, Oil &amp; Safety Checks</h3>
+                <p>This text will be replaced with the service or product description you desire—such as tire changeovers, fluid maintenance, and multi-point safety inspections.</p>
               </div>
-            </div>
-            <div class="feature-row">
-              <div class="feature-icon" aria-hidden="true">📸</div>
-              <div>
-                <h3>Verified Media &amp; Zero Copyright Risk</h3>
-                <p>100% locally hosted fonts and non-people automotive preview images—ready to swap instantly with real photos of your bays, tools, and verified team.</p>
+            </article>
+
+            <article class="bento-side-card reveal" data-category="specialty">
+              <div class="side-card-img">
+                <img
+                  src="./assets/images/mechanic-precision.jpg"
+                  alt="Close-up of a polished classic alloy automotive wheel and lug assembly"
+                  width="1200"
+                  height="800"
+                  loading="lazy"
+                  decoding="async"
+                />
               </div>
-            </div>
+              <div class="side-card-body">
+                <span class="pill-badge pill-badge-navy">Slot 03 • Wheels &amp; Specialty Care</span>
+                <h3>Wheel Service, Alignments &amp; Custom Work</h3>
+                <p>This text will be replaced with the service or product description you desire—covering fleet maintenance, exhaust, diagnostics, or specialty vehicle work.</p>
+              </div>
+            </article>
           </div>
         </div>
 
-        <div class="split-visual reveal">
-          <div class="media-card-dark">
+        <!-- High-Contrast Obsidian Anchor Bar inside Light Section -->
+        <div class="bento-anchor-strip reveal spotlight-card">
+          <div class="anchor-copy">
+            <span class="pill-badge pill-badge-amber">Zero-Compromise Foundation</span>
+            <h3>Every Page Includes Built-In Honeypots, Spam Blockers &amp; Sturdy Custom Code</h3>
+          </div>
+          <a href="#security" class="btn btn-primary btn-pop">Inspect Under the Hood</a>
+        </div>
+      </div>
+
+      <!-- Seamless Diagonal Architectural Divider: Pearl -> Deep Midnight Cobalt -->
+      <div class="wave-divider wave-to-cobalt" aria-hidden="true">
+        <svg viewBox="0 0 1440 110" preserveAspectRatio="none">
+          <path d="M0,78 L1440,12 L1440,110 L0,110 Z" fill="#060e24" />
+          <path d="M0,78 L1440,12" fill="none" stroke="url(#cobaltSeam)" stroke-width="2.5" />
+          <defs>
+            <linearGradient id="cobaltSeam" x1="0%" y1="0%" x2="100%" y2="0%">
+              <stop offset="0%" stop-color="rgba(37,99,235,0.2)" />
+              <stop offset="50%" stop-color="rgba(56,189,248,0.9)" />
+              <stop offset="100%" stop-color="rgba(245,158,11,0.85)" />
+            </linearGradient>
+          </defs>
+        </svg>
+      </div>
+    </section>
+
+    <!-- Section 4: Sticky Split Interactive Security & Craft Inspector (Layered Midnight-Cobalt Circuit Mesh) -->
+    <section class="section section-cobalt" id="security" aria-labelledby="security-heading">
+      <div class="cobalt-mesh" aria-hidden="true"></div>
+      <div class="cobalt-orb cobalt-orb-blue" aria-hidden="true"></div>
+      <div class="cobalt-orb cobalt-orb-crimson" aria-hidden="true"></div>
+
+      <div class="container split-sticky-layout">
+        <!-- Sticky Visual Frame (Uses workshop-bay.jpg ONCE on the entire page!) -->
+        <div class="sticky-visual reveal">
+          <div class="workshop-showcase-card spotlight-card">
+            <div class="showcase-status-bar">
+              <span class="status-live-dot" aria-hidden="true"></span>
+              <span>Built-In Security &amp; Custom Engineering Active</span>
+            </div>
             <img
               src="./assets/images/workshop-bay.jpg"
-              alt="Spotless modern automotive repair bay with two hydraulic lifts and red tool chests"
+              alt="Spotless modern two-lift automotive repair bay with diagnostic scanner cart and red tool cabinets"
               width="1248"
               height="832"
               loading="lazy"
               decoding="async"
             />
-            <div class="checklist-panel">
-              <h3>What Gets Customized Once You Send Your Info</h3>
+            <div class="showcase-checklist">
+              <h3>Launch Swap Checklist (Your Real Info)</h3>
               <ul class="swap-list">
-                <li>Your exact services, specialties, and pricing or estimate notes</li>
-                <li>Your real shop phone number for one-tap mobile calling</li>
-                <li>Your verified business email and real opening hours</li>
-                <li>Your street address and interactive Google Maps directions pin</li>
-                <li>Your real shop photos, official logo, and verified Google reviews</li>
+                <li>Your verified shop phone, email &amp; real business hours</li>
+                <li>Your exact services, specialties &amp; pricing notes</li>
+                <li>Your verified street address &amp; Google Maps directions pin</li>
+                <li>Your real bay photos, logo &amp; Google Business reviews</li>
               </ul>
             </div>
           </div>
         </div>
+
+        <!-- Interactive Tabbed Tech & Comparison Stage (Varied Layout — Not Repetitive Boxes!) -->
+        <div class="security-stage reveal">
+          <span class="section-kicker kicker-amber">Under the Hood • Security &amp; Craft</span>
+          <h2 id="security-heading" class="section-title">Why Sturdy Custom Code Outperforms Generic Auto Templates</h2>
+          <p class="split-lead">
+            Click each pillar below to inspect how your <strong>Greenwood Auto Center</strong> site stops spam bots, loads faster on phones, and eliminates fragile third-party plugin maintenance.
+          </p>
+
+          <!-- Interactive 3-Tab Security Inspector -->
+          <div class="sec-tabs" role="tablist" aria-label="Inspect website engineering pillars">
+            <button type="button" class="sec-tab is-active" role="tab" aria-selected="true" data-sec-tab="honeypot">1. Honeypots &amp; Spam Blockers</button>
+            <button type="button" class="sec-tab" role="tab" aria-selected="false" data-sec-tab="code">2. Sturdy Custom Code</button>
+            <button type="button" class="sec-tab" role="tab" aria-selected="false" data-sec-tab="headers">3. Cloudflare Security Headers</button>
+          </div>
+
+          <div class="sec-panel spotlight-card" id="secPanel-honeypot" role="tabpanel">
+            <h3>Autofill-Safe Honeypot + Submit-Time Spam Blocker</h3>
+            <p>Hidden bot-trap fields (ignored by human password managers) combined with an instant-submit timing guard reject automated spam scripts before they ever reach your shop inbox—plus optional Cloudflare Turnstile CAPTCHA ready to plug in anytime.</p>
+            <div class="sec-pill-row">
+              <span class="tech-tag">Zero-Friction for Real Drivers</span>
+              <span class="tech-tag">Silent Bot Rejection</span>
+              <span class="tech-tag">Turnstile Ready</span>
+            </div>
+          </div>
+
+          <div class="sec-panel spotlight-card" id="secPanel-code" role="tabpanel" hidden>
+            <h3>Zero-Plugin Hand-Coded HTML5, CSS3 &amp; JavaScript</h3>
+            <p>No bloated WordPress themes, no broken plugin updates, and zero external font CDNs. Every font weight and compressed image is hosted right inside your repository for snappy performance on 4G/5G phones.</p>
+            <div class="sec-pill-row">
+              <span class="tech-tag">100% Local Assets</span>
+              <span class="tech-tag">Zero Inline Script Risks</span>
+              <span class="tech-tag">100% Client Code Ownership</span>
+            </div>
+          </div>
+
+          <div class="sec-panel spotlight-card" id="secPanel-headers" role="tabpanel" hidden>
+            <h3>Hardened <code>_headers</code> Security Directives</h3>
+            <p>Pre-configured for Cloudflare Workers &amp; Pages with strict Content-Security-Policy (<code>script-src 'self'</code>), <code>X-Frame-Options: DENY</code>, HSTS preload, and immutable 1-year static asset caching.</p>
+            <div class="sec-pill-row">
+              <span class="tech-tag">Strict CSP Locked</span>
+              <span class="tech-tag">HSTS Preload</span>
+              <span class="tech-tag">Immutable Asset Cache</span>
+            </div>
+          </div>
+
+          <!-- Compact Visual Comparison Matrix -->
+          <div class="compare-deck">
+            <div class="compare-row compare-head">
+              <span>Feature</span>
+              <span>Generic Template</span>
+              <span>This Custom Build</span>
+            </div>
+            <div class="compare-row">
+              <span>Spam Protection</span>
+              <span class="cmp-bad">Unprotected or clunky CAPTCHAs</span>
+              <span class="cmp-good">Honeypots + Spam Blockers</span>
+            </div>
+            <div class="compare-row">
+              <span>Mobile Speed</span>
+              <span class="cmp-bad">Heavy plugins &amp; external CDNs</span>
+              <span class="cmp-good">100% Self-Hosted Local Assets</span>
+            </div>
+            <div class="compare-row">
+              <span>Reliability</span>
+              <span class="cmp-bad">Monthly plugin breakages</span>
+              <span class="cmp-good">Sturdy Hand-Coded Stack</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Seamless Curved Architectural Divider: Midnight Cobalt -> Warm Alabaster Ivory -->
+      <div class="wave-divider wave-to-ivory" aria-hidden="true">
+        <svg viewBox="0 0 1440 110" preserveAspectRatio="none">
+          <path d="M0,32 C420,108 1020,0 1440,76 L1440,110 L0,110 Z" fill="url(#ivoryGrad)" />
+          <path d="M0,32 C420,108 1020,0 1440,76" fill="none" stroke="url(#ivorySeam)" stroke-width="2.5" />
+          <defs>
+            <linearGradient id="ivoryGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+              <stop offset="0%" stop-color="#faf6ef" />
+              <stop offset="50%" stop-color="#f3ede3" />
+              <stop offset="100%" stop-color="#f8f4ec" />
+            </linearGradient>
+            <linearGradient id="ivorySeam" x1="0%" y1="0%" x2="100%" y2="0%">
+              <stop offset="0%" stop-color="rgba(245,158,11,0.15)" />
+              <stop offset="45%" stop-color="rgba(245,158,11,0.9)" />
+              <stop offset="85%" stop-color="rgba(220,38,38,0.8)" />
+              <stop offset="100%" stop-color="rgba(220,38,38,0.15)" />
+            </linearGradient>
+          </defs>
+        </svg>
       </div>
     </section>
 
-    <!-- Section 5: Packages / Highlights, Reviews Preview & FAQ (Crisp White Surface) -->
-    <section class="section section-white" id="packages" aria-labelledby="packages-heading">
+    <!-- Section 5: Warm Alabaster Ivory Offers, Staggered Reviews Preview & Animated FAQ -->
+    <section class="section section-ivory" id="packages" aria-labelledby="packages-heading">
       <div class="container">
-        <div class="section-header reveal">
-          <span class="section-kicker kicker-light">Clear Offers &amp; Social Proof</span>
-          <h2 id="packages-heading" class="section-title">How Your Featured Services, Pricing &amp; Reviews Will Look</h2>
+        <div class="section-split-header reveal">
+          <div>
+            <span class="section-kicker kicker-crimson">Featured Packages &amp; Social Proof</span>
+            <h2 id="packages-heading" class="section-title">Designed for Instant Scannability &amp; Real Customer Trust</h2>
+          </div>
           <p class="section-lead">
-            Clean, high-contrast light sections make service details and customer trust effortless to scan on mobile phones.
+            Warm editorial contrast with an elevated dark centerpiece card keeps featured services unmistakable while keeping pricing and reviews crystal clear.
           </p>
         </div>
 
-        <div class="offers-grid">
-          <article class="offer-card reveal">
-            <span class="offer-badge">Service Slot A</span>
-            <h3>Inspection &amp; Maintenance Package</h3>
-            <p class="offer-note">This text will be replaced with the service or product description you desire, along with your real transparent pricing or "Call for Estimate" details.</p>
-            <ul class="offer-points">
-              <li>Customizable checklist item #1</li>
-              <li>Customizable checklist item #2</li>
-              <li>Customizable warranty or turnaround note</li>
+        <!-- High-Contrast 3-Tier Deck (Light + Obsidian Featured Centerpiece + Light) -->
+        <div class="tier-deck">
+          <article class="tier-card reveal">
+            <span class="tier-tag">Package Slot A</span>
+            <h3>Inspection &amp; Maintenance</h3>
+            <p class="tier-copy">This text will be replaced with the service or product description you desire—plus your real estimate or package pricing.</p>
+            <ul class="tier-list">
+              <li>Customizable inspection bullet #1</li>
+              <li>Customizable fluid or tire bullet #2</li>
+              <li>Clear upfront quote policy note</li>
             </ul>
+            <a href="#contact" class="btn btn-outline-dark btn-full btn-pop">Customize Slot A</a>
           </article>
 
-          <article class="offer-card offer-card-featured reveal">
-            <span class="offer-badge offer-badge-accent">Most Popular Slot</span>
-            <h3>Diagnostics &amp; Core Mechanical Repair</h3>
-            <p class="offer-note">This text will be replaced with the service or product description you desire. Highlight your signature repair work, honest written quotes, and fast turnaround.</p>
-            <ul class="offer-points">
-              <li>Customizable specialty highlight #1</li>
-              <li>Customizable specialty highlight #2</li>
-              <li>Built-in spam blockers, honeypots &amp; sturdy custom code</li>
+          <article class="tier-card tier-card-obsidian spotlight-card reveal">
+            <span class="pill-badge pill-badge-amber">Signature Spotlight Slot</span>
+            <h3>Diagnostics &amp; Core Repair</h3>
+            <p class="tier-copy">This text will be replaced with the service or product description you desire—spotlighting your shop's highest-demand repair specialties and fast turnaround.</p>
+            <ul class="tier-list">
+              <li>Customizable signature service #1</li>
+              <li>Customizable parts &amp; warranty highlight #2</li>
+              <li>Backed by honeypots, spam blockers &amp; sturdy custom code</li>
             </ul>
+            <a href="#contact" class="btn btn-primary btn-full btn-pop">Customize Featured Slot</a>
           </article>
 
-          <article class="offer-card reveal">
-            <span class="offer-badge">Service Slot C</span>
-            <h3>Seasonal Prep &amp; Fleet Service</h3>
-            <p class="offer-note">This text will be replaced with the service or product description you desire—such as winter/summer tire prep, alignment checks, or commercial fleet care.</p>
-            <ul class="offer-points">
-              <li>Customizable seasonal offer #1</li>
-              <li>Customizable fleet or booking option #2</li>
-              <li>Direct tap-to-call &amp; inquiry form routing</li>
+          <article class="tier-card reveal">
+            <span class="tier-tag">Package Slot C</span>
+            <h3>Seasonal Prep &amp; Fleet Care</h3>
+            <p class="tier-copy">This text will be replaced with the service or product description you desire—such as winter/summer prep or commercial fleet service.</p>
+            <ul class="tier-list">
+              <li>Customizable seasonal highlight #1</li>
+              <li>Customizable fleet or priority booking #2</li>
+              <li>One-tap mobile phone &amp; directions ready</li>
             </ul>
+            <a href="#contact" class="btn btn-outline-dark btn-full btn-pop">Customize Slot C</a>
           </article>
         </div>
 
-        <!-- Transparent Reviews Preview (Zero Fabricated Testimonials) -->
+        <!-- Staggered Offset Google Reviews Preview (Zero Fabricated Quotes) -->
         <div class="reviews-block" id="reviews">
           <div class="sub-header reveal">
-            <span class="section-kicker kicker-light">Verified Google Reviews Ready</span>
+            <span class="section-kicker kicker-crimson">Verified Google Reviews Ready</span>
             <h3>Your Real Customer Reviews Will Display Here</h3>
-            <p>We never publish fake customer testimonials. Once connected, this responsive 3-column grid showcases real verified reviews from Greenwood Auto Center customers.</p>
+            <p>Zero invented customer quotes. Once connected at launch, this staggered 3-card showcase displays verified Google Business reviews from Greenwood Auto Center drivers.</p>
           </div>
 
-          <div class="reviews-grid">
-            <article class="review-preview-card reveal">
-              <div class="review-stars" aria-label="5-star Google review layout preview">★★★★★</div>
-              <p class="review-copy">“This preview card will be replaced with a real, verified Google Business review from one of your Greenwood Auto Center customers.”</p>
-              <div class="review-meta">
+          <div class="reviews-stagger">
+            <article class="review-slot-card reveal">
+              <div class="review-top-bar">
+                <span class="review-stars" aria-label="5-star layout preview">★★★★★</span>
+                <span class="review-pill">Google Review Slot 01</span>
+              </div>
+              <p class="review-quote">“This preview card will be replaced with a real, verified Google Business review from one of your Greenwood Auto Center customers.”</p>
+              <div class="review-author">
                 <strong>Verified Customer Name</strong>
                 <span>Connected at Launch</span>
               </div>
             </article>
 
-            <article class="review-preview-card reveal">
-              <div class="review-stars" aria-label="5-star Google review layout preview">★★★★★</div>
-              <p class="review-copy">“This preview card will be replaced with a real, verified Google Business review highlighting your shop's honest quotes and quality work.”</p>
-              <div class="review-meta">
+            <article class="review-slot-card review-slot-offset reveal">
+              <div class="review-top-bar">
+                <span class="review-stars" aria-label="5-star layout preview">★★★★★</span>
+                <span class="review-pill">Google Review Slot 02</span>
+              </div>
+              <p class="review-quote">“This preview card will be replaced with a real, verified Google Business review highlighting honest diagnostics and reliable repairs.”</p>
+              <div class="review-author">
                 <strong>Verified Customer Name</strong>
                 <span>Connected at Launch</span>
               </div>
             </article>
 
-            <article class="review-preview-card reveal">
-              <div class="review-stars" aria-label="5-star Google review layout preview">★★★★★</div>
-              <p class="review-copy">“This preview card will be replaced with a real, verified Google Business review plus a direct link to your Google Business Profile.”</p>
-              <div class="review-meta">
+            <article class="review-slot-card reveal">
+              <div class="review-top-bar">
+                <span class="review-stars" aria-label="5-star layout preview">★★★★★</span>
+                <span class="review-pill">Google Review Slot 03</span>
+              </div>
+              <p class="review-quote">“This preview card will be replaced with a real, verified Google Business review plus a direct link to your Google Business Profile.”</p>
+              <div class="review-author">
                 <strong>Verified Customer Name</strong>
                 <span>Connected at Launch</span>
               </div>
@@ -484,61 +594,90 @@
           </div>
         </div>
 
-        <!-- FAQ Accordions -->
+        <!-- Interactive FAQ Accordions -->
         <div class="faq-block" id="faq">
           <div class="sub-header reveal">
-            <span class="section-kicker kicker-light">Frequently Asked Questions</span>
-            <h3>Common Questions About This Website Build</h3>
+            <span class="section-kicker kicker-crimson">Common Questions</span>
+            <h3>Answers About Customizing &amp; Launching This Site</h3>
           </div>
 
           <div class="faq-list">
             <details class="faq-item reveal">
-              <summary>Can every heading, service description, photo, and phone number be customized?</summary>
+              <summary>
+                <span>Can every heading, service description, photo, and phone number be customized?</span>
+                <span class="faq-plus" aria-hidden="true">+</span>
+              </summary>
               <p>Yes. Every preview text block will be replaced with the exact service or product descriptions, shop hours, phone number, email, address, and real bay photos you want before launch.</p>
             </details>
 
             <details class="faq-item reveal">
-              <summary>How do the built-in honeypots and spam blockers protect our inbox?</summary>
+              <summary>
+                <span>How do the built-in honeypots and spam blockers protect our inbox?</span>
+                <span class="faq-plus" aria-hidden="true">+</span>
+              </summary>
               <p>The contact form includes an invisible autofill-safe honeypot field and a submit-time bot guard. Automated spam scripts get blocked silently before reaching your inbox, and Cloudflare Turnstile can also be enabled if desired.</p>
             </details>
 
             <details class="faq-item reveal">
-              <summary>Why build sturdy custom code instead of a drag-and-drop website template?</summary>
+              <summary>
+                <span>Why build sturdy custom code instead of a drag-and-drop website template?</span>
+                <span class="faq-plus" aria-hidden="true">+</span>
+              </summary>
               <p>Hand-coded HTML, CSS, and JavaScript with self-hosted local fonts and images load noticeably faster on phones, avoid recurring plugin breakage, and give Google clean, lightweight pages to rank.</p>
             </details>
 
             <details class="faq-item reveal">
-              <summary>Can we add Google Maps directions or online appointment scheduling?</summary>
+              <summary>
+                <span>Can we add Google Maps directions or online appointment scheduling?</span>
+                <span class="faq-plus" aria-hidden="true">+</span>
+              </summary>
               <p>Yes. Once you confirm your shop address and preferred booking workflow, we can wire in an interactive Google Maps embed, one-tap mobile directions, and optional Google Calendar appointment scheduling.</p>
             </details>
           </div>
         </div>
 
-        <!-- High-Contrast Dark Obsidian-Cobalt CTA Banner (Zero White-on-White Risk) -->
-        <div class="cta-banner reveal">
+        <!-- High-Contrast Floating Dark CTA Banner -->
+        <div class="cta-banner spotlight-card reveal">
           <div class="cta-banner-copy">
-            <span class="section-kicker kicker-dark">Ready to Customize for Greenwood Auto Center?</span>
-            <h3>Send Your Real Shop Info &amp; We'll Swap Everything In</h3>
-            <p>Your finished website comes complete with your real services, verified contact details, honeypots, spam blockers, and sturdy custom code you own 100%.</p>
+            <span class="section-kicker kicker-amber">Ready to Customize for Greenwood Auto Center?</span>
+            <h3>Send Your Shop Details &amp; Watch Everything Snap Into Place</h3>
+            <p>Your finished website ships with your real services, verified contact info, built-in honeypots, spam blockers, and sturdy custom code you own 100%.</p>
           </div>
           <div class="cta-banner-actions">
-            <a href="#contact" class="btn btn-primary btn-lg">Test Contact &amp; Spam Demo</a>
+            <a href="#contact" class="btn btn-primary btn-lg btn-pop">Launch Spam-Blocker Demo</a>
           </div>
         </div>
       </div>
+
+      <!-- Seamless Curved Architectural Divider: Warm Ivory -> Carbon-Obsidian Mesh -->
+      <div class="wave-divider wave-to-carbon" aria-hidden="true">
+        <svg viewBox="0 0 1440 110" preserveAspectRatio="none">
+          <path d="M0,74 C440,6 980,104 1440,26 L1440,110 L0,110 Z" fill="#050811" />
+          <path d="M0,74 C440,6 980,104 1440,26" fill="none" stroke="url(#carbonSeam)" stroke-width="2.5" />
+          <defs>
+            <linearGradient id="carbonSeam" x1="0%" y1="0%" x2="100%" y2="0%">
+              <stop offset="0%" stop-color="rgba(220,38,38,0.15)" />
+              <stop offset="50%" stop-color="rgba(239,68,68,0.85)" />
+              <stop offset="100%" stop-color="rgba(16,185,129,0.75)" />
+            </linearGradient>
+          </defs>
+        </svg>
+      </div>
     </section>
 
-    <!-- Section 6: Contact, Map Preview & Interactive Honeypot / Spam-Blocker Demo (Deep Obsidian) -->
-    <section class="section section-obsidian" id="contact" aria-labelledby="contact-heading">
+    <!-- Section 6: Split Interactive Contact Hub & Live Honeypot / Spam-Blocker Lab (Carbon-Obsidian Mesh) -->
+    <section class="section section-carbon" id="contact" aria-labelledby="contact-heading">
+      <div class="carbon-mesh" aria-hidden="true"></div>
+
       <div class="container contact-grid">
         <div class="contact-info reveal">
-          <span class="section-kicker kicker-dark">Direct Customer Connection</span>
+          <span class="section-kicker kicker-amber">Direct Customer Connection</span>
           <h2 id="contact-heading" class="section-title">Turn Local Searches Into Phone Calls &amp; Booked Bays</h2>
           <p class="split-lead">
-            This area connects directly to your shop's verified phone number, business email, hours, and Google Maps pin so local drivers can reach you in one tap.
+            Connect your verified phone number, business email, hours, and Google Maps location so drivers on the road can call or navigate to your shop in one tap.
           </p>
 
-          <div class="contact-card-dark">
+          <div class="contact-card-dark spotlight-card">
             <div class="contact-row">
               <span class="contact-label">Shop Phone (One-Tap Call)</span>
               <p class="contact-val">Your verified Greenwood Auto Center phone number will be linked here.</p>
@@ -547,7 +686,7 @@
               <span class="contact-label">Shop Email</span>
               <div class="contact-val-row">
                 <span class="contact-val">Your verified shop email goes here</span>
-                <button type="button" class="btn-copy" id="copyPreviewNoteBtn" data-copy-text="Your verified Greenwood Auto Center email will be copied cleanly with one click.">
+                <button type="button" class="btn-copy btn-pop" id="copyPreviewNoteBtn" data-copy-text="Your verified Greenwood Auto Center email will be copied cleanly with one click.">
                   Test Copy Button
                 </button>
               </div>
@@ -558,28 +697,32 @@
             </div>
           </div>
 
-          <!-- Styled Google Maps Preview Slot -->
-          <div class="map-preview-card">
-            <div class="map-preview-badge">Google Maps Slot Ready</div>
-            <h3>Interactive Shop Map &amp; One-Tap Directions</h3>
-            <p>Once your verified street address is provided, an embedded Google Map and mobile "Get Directions" button will load right here.</p>
+          <div class="map-preview-card spotlight-card">
+            <div class="map-pin-visual" aria-hidden="true">
+              <span class="pin-pulse"></span>
+              <span class="pin-core"></span>
+            </div>
+            <div>
+              <span class="pill-badge pill-badge-amber">Google Maps Slot Ready</span>
+              <h3>Interactive Shop Map &amp; One-Tap Directions</h3>
+              <p>Once you share your verified street address, a live Google Map and mobile "Get Directions" button will load right here.</p>
+            </div>
           </div>
         </div>
 
         <div class="contact-form-wrap reveal">
-          <div class="form-card">
+          <div class="form-card spotlight-card">
             <div class="form-card-header">
               <div>
                 <h3>Appointment Inquiry <span class="badge-secure">Honeypot + Spam Blocker</span></h3>
-                <p class="form-sub">Interactive preview form demonstrating built-in bot protection.</p>
+                <p class="form-sub">Test how the invisible trap blocks automated spam bots live.</p>
               </div>
-              <button type="button" class="btn-demo-toggle" id="testSpamBtn">
-                Test Spam Blocker Demo
+              <button type="button" class="btn-demo-toggle btn-pop" id="testSpamBtn">
+                Simulate Spam Bot Attack
               </button>
             </div>
 
             <form id="contactForm" novalidate>
-              <!-- Autofill-safe invisible honeypot field (humans never see or fill this) -->
               <div class="hp-field" aria-hidden="true">
                 <label for="company_website_trap">Leave this blank</label>
                 <input
@@ -617,7 +760,7 @@
                 <span class="field-error" id="serviceMessageError" role="alert"></span>
               </div>
 
-              <button type="submit" class="btn btn-primary btn-full btn-lg">
+              <button type="submit" class="btn btn-primary btn-full btn-lg btn-pop">
                 Test Valid Human Inquiry
               </button>
 
@@ -627,7 +770,7 @@
 
           <div class="honeypot-explainer">
             <p>
-              <strong>🛡️ How the Spam Blocker Works:</strong> This form combines an autofill-safe invisible honeypot trap with a minimum submit-time guard. Automated spam bots trigger the trap and are silently rejected before reaching your inbox—backed by sturdy custom code and strict security headers.
+              <strong>🛡️ Live Bot Protection:</strong> An autofill-safe invisible honeypot trap paired with a submit-time guard silently blocks automated spam before it reaches your inbox—backed by sturdy custom code and strict Cloudflare <code>_headers</code>.
             </p>
           </div>
         </div>
@@ -636,18 +779,19 @@
   </main>
 
   <footer class="site-footer">
+    <div class="footer-glow-line" aria-hidden="true"></div>
     <div class="container footer-grid">
       <div class="footer-brand">
         <a href="#top" class="brand" aria-label="Greenwood Auto Center">
           <svg class="brand-emblem" width="36" height="36" viewBox="0 0 64 64" fill="none" aria-hidden="true">
-            <rect width="64" height="64" rx="14" fill="#131A26" stroke="rgba(255,255,255,0.16)" stroke-width="2" />
+            <rect width="64" height="64" rx="14" fill="#131A26" stroke="rgba(255,255,255,0.2)" stroke-width="2" />
             <path d="M32 9L51 17V30.5C51 43.2 42.6 53.4 32 56.8C21.4 53.4 13 43.2 13 30.5V17L32 9Z" fill="#0B1220" stroke="#EF4444" stroke-width="2.6" />
             <path d="M39.5 22.5a7 7 0 0 0-8.9 8.9l-8.4 8.4a2.2 2.2 0 1 0 3.1 3.1l8.4-8.4a7 7 0 0 0 8.9-8.9l-3.6 3.6-3.1-3.1 3.6-3.6Z" fill="#F59E0B" />
           </svg>
           <span class="brand-name">Greenwood Auto Center</span>
         </a>
         <p class="footer-tagline">
-          Custom sample preview built with local speed, honeypots, spam blockers, and sturdy custom code.
+          Custom sample preview engineered with layered design, seamless transitions, honeypots, spam blockers, and sturdy custom code.
         </p>
       </div>
 
@@ -656,7 +800,7 @@
         <ul>
           <li><a href="#services">Services Preview</a></li>
           <li><a href="#security">Security &amp; Code</a></li>
-          <li><a href="#packages">Offers &amp; Pricing</a></li>
+          <li><a href="#packages">Featured Offers</a></li>
           <li><a href="./contact.html">Contact &amp; Booking Page</a></li>
           <li><a href="./privacy.html">Privacy Policy</a></li>
           <li><a href="./terms.html">Terms of Service</a></li>
@@ -689,6 +833,6 @@
     </div>
   </footer>
 
-  <script src="./script.js?v=20261222d" defer></script>
+  <script src="./script.js?v=20261222e" defer></script>
 </body>
 </html>
