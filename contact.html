@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact &amp; Booking Preview | Greenwood Auto Center</title>
+  <meta name="description" content="Contact, directions, and anti-spam booking form preview for Greenwood Auto Center featuring honeypots, spam blockers, and sturdy custom code." />
+
+  <meta property="og:title" content="Contact &amp; Booking Preview | Greenwood Auto Center" />
+  <meta property="og:description" content="Preview Greenwood Auto Center's contact card, Google Maps slot, and interactive honeypot spam-blocker inquiry form." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="./assets/images/hero-garage.jpg" />
+
+  <link rel="icon" type="image/svg+xml" href="./assets/images/favicon.svg" />
+  <link rel="stylesheet" href="./styles.css?v=20261222c" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header is-scrolled" id="siteHeader">
+    <div class="container header-inner">
+      <a href="./index.html" class="brand" aria-label="Greenwood Auto Center Home">
+        <svg class="brand-emblem" width="40" height="40" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+          <rect width="64" height="64" rx="14" fill="#131A26" stroke="rgba(255,255,255,0.16)" stroke-width="2" />
+          <path d="M32 9L51 17V30.5C51 43.2 42.6 53.4 32 56.8C21.4 53.4 13 43.2 13 30.5V17L32 9Z" fill="#0B1220" stroke="#EF4444" stroke-width="2.6" />
+          <path d="M39.5 22.5a7 7 0 0 0-8.9 8.9l-8.4 8.4a2.2 2.2 0 1 0 3.1 3.1l8.4-8.4a7 7 0 0 0 8.9-8.9l-3.6 3.6-3.1-3.1 3.6-3.6Z" fill="#F59E0B" />
+        </svg>
+        <span class="brand-text">
+          <span class="brand-name">Greenwood Auto Center</span>
+          <span class="brand-sub">Custom Website Preview</span>
+        </span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary Navigation">
+        <a href="./index.html#services" class="nav-link">Services</a>
+        <a href="./index.html#security" class="nav-link">Security &amp; Code</a>
+        <div class="nav-dropdown" id="learnMoreDropdown">
+          <button type="button" class="nav-link dropdown-trigger" id="learnMoreBtn" aria-expanded="false" aria-controls="learnMoreMenu">
+            <span>Learn More</span>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="m6 9 6 6 6-6" />
+            </svg>
+          </button>
+          <div class="dropdown-menu" id="learnMoreMenu" hidden>
+            <a href="./index.html#packages">Service Highlights &amp; Pricing</a>
+            <a href="./index.html#reviews">Google Reviews Preview</a>
+            <a href="./index.html#faq">Common Questions</a>
+            <a href="./privacy.html">Privacy Policy Preview</a>
+            <a href="./terms.html">Terms of Service Preview</a>
+          </div>
+        </div>
+        <a href="./contact.html" class="nav-link" aria-current="page">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="./index.html" class="btn btn-secondary btn-sm">Back to Home</a>
+      </div>
+
+      <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-expanded="false" aria-controls="mobileDrawer" aria-label="Open navigation menu">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+    </div>
+
+    <div class="mobile-drawer" id="mobileDrawer" hidden>
+      <div class="container mobile-drawer-inner">
+        <nav class="mobile-nav" aria-label="Mobile Navigation">
+          <a href="./index.html">Home</a>
+          <a href="./index.html#services">Services Preview</a>
+          <a href="./index.html#security">Security, Honeypots &amp; Code</a>
+          <a href="./contact.html" aria-current="page">Contact &amp; Booking Preview</a>
+          <a href="./privacy.html">Privacy Policy Preview</a>
+          <a href="./terms.html">Terms of Service Preview</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="subpage-hero" aria-labelledby="contact-page-heading">
+      <div class="container">
+        <span class="section-kicker kicker-dark">Contact &amp; Booking Preview</span>
+        <h1 id="contact-page-heading" class="subpage-title">Reach Greenwood Auto Center in One Tap</h1>
+        <p class="subpage-lead">
+          This page demonstrates how drivers can call, copy your email, view Google Maps directions, or send a spam-protected appointment inquiry. This text will be replaced with the service or product description you desire, backed by honeypots, spam blockers, and sturdy custom code.
+        </p>
+      </div>
+    </section>
+
+    <section class="section section-obsidian" aria-label="Contact Options and Live Spam Blocker Form">
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <div class="contact-card-dark">
+            <div class="contact-row">
+              <span class="contact-label">Direct Shop Phone</span>
+              <p class="contact-val">Your verified Greenwood Auto Center phone number will be wired as a one-tap call link here.</p>
+            </div>
+            <div class="contact-row">
+              <span class="contact-label">Direct Shop Email (Zero-Friction Card)</span>
+              <div class="contact-val-row">
+                <span class="contact-val">Your verified business email goes here</span>
+                <button type="button" class="btn-copy" id="copyPreviewNoteBtn" data-copy-text="Your verified Greenwood Auto Center email will be copied cleanly with one click.">
+                  Test Copy Button
+                </button>
+              </div>
+            </div>
+            <div class="contact-row">
+              <span class="contact-label">Shop Hours</span>
+              <p class="contact-val">Your real weekday, weekend, and holiday hours will display here.</p>
+            </div>
+          </div>
+
+          <div class="map-preview-card">
+            <div class="map-preview-badge">Google Maps &amp; Directions Ready</div>
+            <h2>Interactive Shop Map Slot</h2>
+            <p>Once you share your verified street address, an embedded Google Map and mobile one-tap directions button will load right here.</p>
+          </div>
+
+          <div class="map-preview-card calendar-preview-card">
+            <div class="map-preview-badge">Optional Live Booking Ready</div>
+            <h2>Google Calendar Appointment Slot</h2>
+            <p>Want drivers to pick an inspection or tire-swap time slot online? We can embed your Google Calendar Appointment Schedule here with a mobile-friendly booking card.</p>
+          </div>
+        </div>
+
+        <div class="contact-form-wrap">
+          <div class="form-card">
+            <div class="form-card-header">
+              <div>
+                <h2>Appointment Inquiry <span class="badge-secure">Honeypot + Spam Blocker</span></h2>
+                <p class="form-sub">Try the red demo button to see the built-in spam blocker stop an automated bot.</p>
+              </div>
+              <button type="button" class="btn-demo-toggle" id="testSpamBtn">
+                Test Spam Blocker Demo
+              </button>
+            </div>
+
+            <form id="contactForm" novalidate>
+              <div class="hp-field" aria-hidden="true">
+                <label for="company_website_trap">Leave this blank</label>
+                <input
+                  type="text"
+                  id="company_website_trap"
+                  name="company_website_trap"
+                  tabindex="-1"
+                  autocomplete="new-password"
+                  data-lpignore="true"
+                  data-1p-ignore="true"
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="customerName">Full Name <span aria-hidden="true">*</span></label>
+                <input type="text" id="customerName" name="customerName" placeholder="Driver's name" required autocomplete="name" />
+                <span class="field-error" id="customerNameError" role="alert"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="customerEmail">Email Address <span aria-hidden="true">*</span></label>
+                <input type="email" id="customerEmail" name="customerEmail" placeholder="driver@example.com" required autocomplete="email" />
+                <span class="field-error" id="customerEmailError" role="alert"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="vehicleInfo">Vehicle Year / Make / Model <span aria-hidden="true">*</span></label>
+                <input type="text" id="vehicleInfo" name="vehicleInfo" placeholder="e.g., 2021 Toyota RAV4" required />
+                <span class="field-error" id="vehicleInfoError" role="alert"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="serviceMessage">Service Needed <span aria-hidden="true">*</span></label>
+                <textarea id="serviceMessage" name="serviceMessage" rows="4" placeholder="Describe the service, noise, or inspection needed..." required></textarea>
+                <span class="field-error" id="serviceMessageError" role="alert"></span>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-full btn-lg">
+                Test Valid Human Inquiry
+              </button>
+
+              <div class="form-feedback" id="formFeedback" role="status" aria-live="polite" hidden></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="./index.html" class="brand" aria-label="Greenwood Auto Center">
+          <svg class="brand-emblem" width="36" height="36" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+            <rect width="64" height="64" rx="14" fill="#131A26" stroke="rgba(255,255,255,0.16)" stroke-width="2" />
+            <path d="M32 9L51 17V30.5C51 43.2 42.6 53.4 32 56.8C21.4 53.4 13 43.2 13 30.5V17L32 9Z" fill="#0B1220" stroke="#EF4444" stroke-width="2.6" />
+            <path d="M39.5 22.5a7 7 0 0 0-8.9 8.9l-8.4 8.4a2.2 2.2 0 1 0 3.1 3.1l8.4-8.4a7 7 0 0 0 8.9-8.9l-3.6 3.6-3.1-3.1 3.6-3.6Z" fill="#F59E0B" />
+          </svg>
+          <span class="brand-name">Greenwood Auto Center</span>
+        </a>
+        <p class="footer-tagline">
+          Custom sample preview built with local speed, honeypots, spam blockers, and sturdy custom code.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h3>Navigation</h3>
+        <ul>
+          <li><a href="./index.html">Home</a></li>
+          <li><a href="./index.html#services">Services Preview</a></li>
+          <li><a href="./index.html#security">Security &amp; Code</a></li>
+          <li><a href="./contact.html">Contact &amp; Booking</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3>Legal Preview</h3>
+        <ul>
+          <li><a href="./privacy.html">Privacy Policy</a></li>
+          <li><a href="./terms.html">Terms of Service</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3>Shop Contact</h3>
+        <ul>
+          <li>Your verified phone number</li>
+          <li>Your verified business email</li>
+          <li>Your street address &amp; Google Maps pin</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>Sample Website Preview for Greenwood Auto Center • All text, services, photos, and contact info will be customized with your verified details before launch.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./script.js?v=20261222c" defer></script>
+</body>
+</html>

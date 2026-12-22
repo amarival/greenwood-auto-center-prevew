@@ -1159,6 +1159,7 @@ section[id],
   margin-bottom: 10px;
 }
 
+.map-preview-card h2,
 .map-preview-card h3 {
   margin: 0 0 6px;
   font-family: var(--font-display);
@@ -1190,6 +1191,7 @@ section[id],
   margin-bottom: 22px;
 }
 
+.form-card-header h2,
 .form-card-header h3 {
   margin: 0 0 4px;
   font-family: var(--font-display);
@@ -1375,6 +1377,93 @@ section[id],
   margin: 0;
   font-size: 0.88rem;
   color: var(--text-muted-dark);
+}
+
+.footer-simple a {
+  color: var(--accent-amber-text-dark);
+  font-weight: 600;
+}
+.footer-simple a:hover {
+  text-decoration: underline;
+}
+
+/* Subpages (Contact, Privacy, Terms, 404) */
+.subpage-hero {
+  padding: calc(var(--header-height) + 60px) 0 48px;
+  background:
+    radial-gradient(circle at 80% 15%, rgba(29, 78, 216, 0.28), transparent 50%),
+    linear-gradient(180deg, #060911 0%, #0b1428 100%);
+  color: #ffffff;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.subpage-title {
+  margin: 0 0 14px;
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 3.8vw, 3.2rem);
+  line-height: 1.1;
+  color: #ffffff;
+}
+
+.subpage-lead {
+  margin: 0;
+  max-width: 66ch;
+  color: var(--text-muted-dark);
+  font-size: 1.05rem;
+}
+
+.calendar-preview-card {
+  margin-top: 18px;
+}
+
+.legal-card {
+  max-width: 960px;
+  padding: clamp(26px, 4vw, 44px);
+  border-radius: 22px;
+  background: var(--bg-white);
+  border: 1px solid var(--border-light);
+  box-shadow: var(--shadow-light);
+  color: var(--text-on-light);
+}
+
+.legal-card h2 {
+  margin: 28px 0 10px;
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+  color: var(--text-on-light);
+}
+.legal-card h2:first-child {
+  margin-top: 0;
+}
+
+.legal-card p {
+  margin: 0;
+  color: var(--text-muted-light);
+}
+
+.not-found-section {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  background:
+    radial-gradient(circle at 25% 20%, rgba(220, 38, 38, 0.2), transparent 45%),
+    radial-gradient(circle at 75% 80%, rgba(29, 78, 216, 0.3), transparent 50%),
+    var(--bg-obsidian);
+  color: #ffffff;
+}
+
+.not-found-inner {
+  max-width: 720px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.not-found-title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(2.4rem, 5vw, 3.8rem);
+  line-height: 1.08;
 }
 
 /* Scroll Reveal */
