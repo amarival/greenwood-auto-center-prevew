@@ -1,45 +1,124 @@
 /* ==========================================================================
-   Greenwood Auto Center — Interactive Pitch Script
+   Greenwood Auto Center — External Interactive Script (Zero Inline JS)
    ========================================================================== */
 (() => {
   'use strict';
 
-  // 1. Mobile Drawer Navigation
+  const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const pageLoadedAt = Date.now();
+
+  // 1. Header Scroll Frost
+  const siteHeader = document.getElementById('siteHeader');
+  if (siteHeader) {
+    const syncHeader = () => {
+      siteHeader.classList.toggle('is-scrolled', window.scrollY > 24);
+    };
+    syncHeader();
+    window.addEventListener('scroll', syncHeader, { passive: true });
+  }
+
+  // 2. Desktop "Learn More" Accessible Dropdown
+  const learnMoreDropdown = document.getElementById('learnMoreDropdown');
+  const learnMoreBtn = document.getElementById('learnMoreBtn');
+  const learnMoreMenu = document.getElementById('learnMoreMenu');
+
+  if (learnMoreDropdown && learnMoreBtn && learnMoreMenu) {
+    const setDropdown = (open) => {
+      learnMoreBtn.setAttribute('aria-expanded', String(open));
+      if (open) {
+        learnMoreMenu.removeAttribute('hidden');
+      } else {
+        learnMoreMenu.setAttribute('hidden', '');
+      }
+    };
+
+    learnMoreBtn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      setDropdown(learnMoreMenu.hasAttribute('hidden'));
+    });
+
+    learnMoreBtn.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter' || e.key === ' ') {
+        e.preventDefault();
+        setDropdown(learnMoreMenu.hasAttribute('hidden'));
+      } else if (e.key === 'Escape') {
+        setDropdown(false);
+        learnMoreBtn.focus();
+      }
+    });
+
+    learnMoreMenu.querySelectorAll('a').forEach((link) => {
+      link.addEventListener('click', () => setDropdown(false));
+    });
+
+    document.addEventListener('click', (e) => {
+      if (!learnMoreDropdown.contains(e.target)) {
+        setDropdown(false);
+      }
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && !learnMoreMenu.hasAttribute('hidden')) {
+        setDropdown(false);
+        learnMoreBtn.focus();
+      }
+    });
+  }
+
+  // 3. Mobile Hamburger Drawer
   const mobileMenuBtn = document.getElementById('mobileMenuBtn');
   const mobileDrawer = document.getElementById('mobileDrawer');
 
   if (mobileMenuBtn && mobileDrawer) {
-    const toggleDrawer = (open) => {
-      const isOpen = typeof open === 'boolean' ? open : mobileDrawer.hasAttribute('hidden');
-      if (isOpen) {
+    const setDrawer = (open) => {
+      mobileMenuBtn.setAttribute('aria-expanded', String(open));
+      mobileMenuBtn.setAttribute('aria-label', open ? 'Close navigation menu' : 'Open navigation menu');
+      if (open) {
         mobileDrawer.removeAttribute('hidden');
-        mobileMenuBtn.setAttribute('aria-expanded', 'true');
-        mobileMenuBtn.setAttribute('aria-label', 'Close navigation menu');
       } else {
         mobileDrawer.setAttribute('hidden', '');
-        mobileMenuBtn.setAttribute('aria-expanded', 'false');
-        mobileMenuBtn.setAttribute('aria-label', 'Open navigation menu');
       }
     };
 
-    mobileMenuBtn.addEventListener('click', () => toggleDrawer());
+    mobileMenuBtn.addEventListener('click', () => {
+      setDrawer(mobileDrawer.hasAttribute('hidden'));
+    });
 
     mobileDrawer.querySelectorAll('a').forEach((link) => {
-      link.addEventListener('click', () => toggleDrawer(false));
+      link.addEventListener('click', () => setDrawer(false));
     });
 
     document.addEventListener('keydown', (e) => {
       if (e.key === 'Escape' && !mobileDrawer.hasAttribute('hidden')) {
-        toggleDrawer(false);
+        setDrawer(false);
         mobileMenuBtn.focus();
       }
     });
   }
 
-  // 2. Scroll Reveal Choreography & Animated Metric Counters
-  const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const revealEls = document.querySelectorAll('.reveal');
+  // 4. Interactive Service Filter Pills
+  const filterPills = document.querySelectorAll('.filter-pill[data-filter]');
+  const serviceCards = document.querySelectorAll('#servicesGrid .service-card[data-category]');
 
+  if (filterPills.length && serviceCards.length) {
+    filterPills.forEach((pill) => {
+      pill.addEventListener('click', () => {
+        const chosen = pill.dataset.filter;
+        filterPills.forEach((btn) => {
+          const active = btn === pill;
+          btn.classList.toggle('is-active', active);
+          btn.setAttribute('aria-selected', String(active));
+        });
+        serviceCards.forEach((card) => {
+          const match = chosen === 'all' || card.dataset.category === chosen;
+          card.classList.toggle('is-hidden', !match);
+        });
+      });
+    });
+  }
+
+  // 5. Scroll Reveal & Metric Counters
+  const revealEls = document.querySelectorAll('.reveal');
   if (!prefersReducedMotion && 'IntersectionObserver' in window) {
     const revealObserver = new IntersectionObserver(
       (entries, observer) => {
@@ -50,78 +129,72 @@
           }
         });
       },
-      { threshold: 0.12, rootMargin: '0px 0px -30px 0px' }
+      { threshold: 0.1, rootMargin: '0px 0px -24px 0px' }
     );
-
-    revealEls.forEach((el, index) => {
-      el.style.transitionDelay = `${Math.min((index % 4) * 70, 210)}ms`;
+    revealEls.forEach((el, idx) => {
+      el.style.transitionDelay = `${Math.min((idx % 4) * 65, 195)}ms`;
       revealObserver.observe(el);
     });
   } else {
     revealEls.forEach((el) => el.classList.add('is-visible'));
   }
 
-  // Metric counters
   const metricValues = document.querySelectorAll('.metric-value[data-count]');
-  if (!prefersReducedMotion && 'IntersectionObserver' in window) {
+  if (!prefersReducedMotion && 'IntersectionObserver' in window && metricValues.length) {
     const counterObserver = new IntersectionObserver(
       (entries, observer) => {
         entries.forEach((entry) => {
           if (!entry.isIntersecting) return;
           const el = entry.target;
-          const target = parseInt(el.dataset.count, 10);
+          const target = parseInt(el.dataset.count || '0', 10);
           const suffix = el.dataset.suffix || '';
-          const duration = 700;
+          const duration = 650;
           const start = performance.now();
 
-          const step = (now) => {
-            const progress = Math.min((now - start) / duration, 1);
-            const eased = 1 - Math.pow(1 - progress, 3);
-            const current = Math.round(eased * target);
-            el.textContent = `${current}${suffix}`;
-            if (progress < 1) {
-              requestAnimationFrame(step);
-            }
+          const tick = (now) => {
+            const p = Math.min((now - start) / duration, 1);
+            const eased = 1 - Math.pow(1 - p, 3);
+            el.textContent = `${Math.round(eased * target)}${suffix}`;
+            if (p < 1) requestAnimationFrame(tick);
           };
-          requestAnimationFrame(step);
+          requestAnimationFrame(tick);
           observer.unobserve(el);
         });
       },
       { threshold: 0.5 }
     );
-
     metricValues.forEach((el) => counterObserver.observe(el));
   }
 
-  // 3. Copy Sample Email Micro-Interaction
-  const copyEmailBtn = document.getElementById('copyEmailBtn');
-  if (copyEmailBtn) {
-    copyEmailBtn.addEventListener('click', async () => {
-      const email = copyEmailBtn.dataset.email || 'youremailhere@gmail.ca';
+  // 6. Preview Copy Button Helper
+  const copyBtn = document.getElementById('copyPreviewNoteBtn');
+  if (copyBtn) {
+    copyBtn.addEventListener('click', async () => {
+      const sampleText = copyBtn.dataset.copyText || 'Copied!';
+      const original = copyBtn.textContent;
       try {
-        await navigator.clipboard.writeText(email);
-        const original = copyEmailBtn.textContent;
-        copyEmailBtn.textContent = 'Copied!';
-        setTimeout(() => {
-          copyEmailBtn.textContent = original;
-        }, 1800);
+        await navigator.clipboard.writeText(sampleText);
+        copyBtn.textContent = 'Copied!';
       } catch {
-        copyEmailBtn.textContent = email;
+        copyBtn.textContent = 'Copy Ready!';
       }
+      setTimeout(() => {
+        copyBtn.textContent = original;
+      }, 1800);
     });
   }
 
-  // 4. Contact Form Validation & Anti-Spam Honeypot Enforcement
+  // 7. Interactive Contact Form + Autofill-Safe Honeypot & Submit-Time Guard
   const contactForm = document.getElementById('contactForm');
-  const honeypotInput = document.getElementById('website_url');
+  const honeypotInput = document.getElementById('company_website_trap');
   const testSpamBtn = document.getElementById('testSpamBtn');
   const formFeedback = document.getElementById('formFeedback');
 
-  const showFeedback = (message, type) => {
+  const showFeedback = (message, kind) => {
     if (!formFeedback) return;
     formFeedback.hidden = false;
     formFeedback.textContent = message;
-    formFeedback.className = `form-feedback ${type === 'blocked' ? 'is-blocked' : 'is-success'}`;
+    formFeedback.className = `form-feedback ${kind === 'blocked' ? 'is-blocked' : 'is-success'}`;
   };
 
   const clearErrors = () => {
@@ -130,18 +203,20 @@
     });
   };
 
+  let simulatedBotRun = false;
+
   if (testSpamBtn && honeypotInput && contactForm) {
     testSpamBtn.addEventListener('click', () => {
-      honeypotInput.value = 'https://spam-bot-example.invalid';
+      simulatedBotRun = true;
+      honeypotInput.value = 'https://automated-bot-demo.invalid';
       const nameEl = document.getElementById('customerName');
       const emailEl = document.getElementById('customerEmail');
       const vehicleEl = document.getElementById('vehicleInfo');
       const msgEl = document.getElementById('serviceMessage');
-      if (nameEl && !nameEl.value) nameEl.value = 'Bot Test';
-      if (emailEl && !emailEl.value) emailEl.value = 'bot@spam-demo.invalid';
-      if (vehicleEl && !vehicleEl.value) vehicleEl.value = 'Automated Script';
+      if (nameEl && !nameEl.value) nameEl.value = 'Automated Bot Test';
+      if (emailEl && !emailEl.value) emailEl.value = 'bot@demo.invalid';
+      if (vehicleEl && !vehicleEl.value) vehicleEl.value = 'Bot Script';
       if (msgEl && !msgEl.value) msgEl.value = 'Simulated spam submission';
-
       contactForm.requestSubmit();
     });
   }
@@ -151,52 +226,57 @@
       e.preventDefault();
       clearErrors();
 
-      // Honeypot check: bots fill the hidden website_url field
+      // Honeypot check
       if (honeypotInput && honeypotInput.value.trim() !== '') {
-        console.warn('[Security] Honeypot triggered — automated spam submission blocked.');
         showFeedback(
-          '🛡️ Spam Blocked by Honeypot: The invisible trap field ("website_url") was filled, so this submission was silently rejected before reaching youremailhere@gmail.ca.',
+          '🛡️ Spam Blocked by Honeypot: The hidden trap field was filled by an automated bot, so this request was silently blocked before reaching your shop inbox.',
           'blocked'
         );
         honeypotInput.value = '';
+        simulatedBotRun = false;
         return;
       }
 
-      // Client-side validation for human visitors
+      // Minimum human submit-time guard (1.5s)
+      if (!simulatedBotRun && Date.now() - pageLoadedAt < 1500) {
+        showFeedback(
+          '🛡️ Spam Blocker Guard: Instant bot-speed submission detected and blocked.',
+          'blocked'
+        );
+        return;
+      }
+
       const name = document.getElementById('customerName');
       const email = document.getElementById('customerEmail');
       const vehicle = document.getElementById('vehicleInfo');
       const message = document.getElementById('serviceMessage');
 
-      let isValid = true;
-
-      if (!name.value.trim()) {
-        document.getElementById('customerNameError').textContent = 'Please enter your name.';
-        isValid = false;
+      let valid = true;
+      if (!name || !name.value.trim()) {
+        const err = document.getElementById('customerNameError');
+        if (err) err.textContent = 'Please enter a name.';
+        valid = false;
+      }
+      if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.value.trim())) {
+        const err = document.getElementById('customerEmailError');
+        if (err) err.textContent = 'Please enter a valid email address.';
+        valid = false;
+      }
+      if (!vehicle || !vehicle.value.trim()) {
+        const err = document.getElementById('vehicleInfoError');
+        if (err) err.textContent = 'Please enter the vehicle year, make, and model.';
+        valid = false;
+      }
+      if (!message || !message.value.trim()) {
+        const err = document.getElementById('serviceMessageError');
+        if (err) err.textContent = 'Please describe the service needed.';
+        valid = false;
       }
 
-      const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-      if (!emailPattern.test(email.value.trim())) {
-        document.getElementById('customerEmailError').textContent = 'Please enter a valid email address.';
-        isValid = false;
-      }
-
-      if (!vehicle.value.trim()) {
-        document.getElementById('vehicleInfoError').textContent = 'Please enter your vehicle make/model.';
-        isValid = false;
-      }
-
-      if (!message.value.trim()) {
-        document.getElementById('serviceMessageError').textContent = 'Please describe the service needed.';
-        isValid = false;
-      }
-
-      if (!isValid) {
-        return;
-      }
+      if (!valid) return;
 
       showFeedback(
-        '✓ Inquiry Verified & Ready! In production, this clean, spam-free request routes directly to youremailhere@gmail.ca.',
+        '✓ Valid Human Inquiry Verified! Once your real email is connected, clean inquiries route straight to your inbox while bots stay blocked.',
         'success'
       );
       contactForm.reset();
