@@ -17,6 +17,7 @@ This site is a custom-coded sample preview prepared for **Greenwood Auto Center*
 
 ## Pages
 - `https://amarival.github.io/greenwood-auto-center-prevew/` — Main Preview Homepage
+- `https://amarival.github.io/greenwood-auto-center-prevew/details.html` — Dedicated Text-Only AIO Description & FAQ Guide (anchored sections: `#overview`, `#brakes-suspension`, `#tires-maintenance`, `#wheels-specialty`, `#how-it-works`, `#pricing-estimates`, `#security-code`, `#faq`)
 - `https://amarival.github.io/greenwood-auto-center-prevew/contact.html` — Contact & Booking Preview
 - `https://amarival.github.io/greenwood-auto-center-prevew/privacy.html` — Privacy Policy Preview
 - `https://amarival.github.io/greenwood-auto-center-prevew/terms.html` — Terms of Service Preview

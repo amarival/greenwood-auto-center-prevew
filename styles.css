@@ -901,6 +901,20 @@ section[id],
   color: var(--ink-muted-light);
 }
 
+.deep-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: var(--crimson-deep);
+  transition: transform 0.2s var(--spring), color 0.2s ease;
+}
+.deep-link:hover {
+  color: var(--ink-dark);
+  transform: translateX(4px);
+}
+
 .is-hidden {
   display: none !important;
 }
@@ -1947,6 +1961,118 @@ section[id],
   font-family: var(--font-display);
   font-size: clamp(2.4rem, 5vw, 3.9rem);
   line-height: 1.08;
+}
+
+/* Text-Only AIO Description & FAQ Page (Zero Images, Zero Animations, Nice Layered Background) */
+.page-static,
+.page-static * {
+  animation: none !important;
+  transition: none !important;
+}
+
+.details-canvas {
+  padding: calc(var(--header-height) + 56px) 0 84px;
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at 12% 14%, rgba(37, 99, 235, 0.28), transparent 44%),
+    radial-gradient(circle at 88% 36%, rgba(220, 38, 38, 0.16), transparent 42%),
+    radial-gradient(circle at 20% 86%, rgba(245, 158, 11, 0.14), transparent 44%),
+    radial-gradient(rgba(255, 255, 255, 0.08) 1px, transparent 1px),
+    linear-gradient(165deg, #050811 0%, #09142b 48%, #060b18 100%);
+  background-size: auto, auto, auto, 28px 28px, auto;
+  color: #ffffff;
+}
+
+.details-wrap {
+  max-width: 1080px;
+}
+
+.details-intro {
+  margin-bottom: 34px;
+}
+
+.details-title {
+  margin: 0 0 14px;
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 3.8vw, 3.2rem);
+  line-height: 1.1;
+  color: #ffffff;
+}
+
+.details-lead {
+  margin: 0 0 24px;
+  max-width: 72ch;
+  font-size: 1.05rem;
+  color: var(--ink-muted-dark);
+}
+
+.toc-jump-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 18px;
+  border-radius: 18px;
+  background: rgba(12, 20, 38, 0.86);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+}
+
+.toc-jump-bar a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 14px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  color: var(--amber-bright);
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+.toc-jump-bar a:hover {
+  background: rgba(251, 191, 36, 0.18);
+  color: #ffffff;
+}
+
+.details-doc {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.details-block {
+  padding: clamp(24px, 3.4vw, 36px);
+  border-radius: 20px;
+  background: rgba(10, 17, 32, 0.9);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-left: 4px solid var(--amber-bright);
+  scroll-margin-top: calc(var(--header-height) + 20px);
+}
+
+.details-block h2 {
+  margin: 0 0 12px;
+  font-family: var(--font-display);
+  font-size: clamp(1.3rem, 2vw, 1.65rem);
+  color: #ffffff;
+}
+
+.details-block p {
+  margin: 0;
+  font-size: 1.02rem;
+  line-height: 1.72;
+  color: var(--ink-muted-dark);
+}
+
+.details-back-links {
+  margin-top: 16px !important;
+  padding-top: 14px;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.details-back-links a {
+  color: var(--amber-bright);
+  font-weight: 700;
+  text-decoration: underline;
 }
 
 /* Staggered Spring Scroll Reveal */
