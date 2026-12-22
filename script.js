@@ -108,49 +108,7 @@
     });
   }
 
-  // 5. Interactive Services Filter Bar with Sliding Active Thumb
-  const filterBar = document.getElementById('filterBar');
-  const filterThumb = document.getElementById('filterThumb');
-  const filterPills = Array.from(document.querySelectorAll('.filter-pill[data-filter]'));
-  const serviceCards = Array.from(document.querySelectorAll('#servicesGrid [data-category]'));
-
-  const moveFilterThumb = (activeBtn) => {
-    if (!filterBar || !filterThumb || !activeBtn) return;
-    const barRect = filterBar.getBoundingClientRect();
-    const btnRect = activeBtn.getBoundingClientRect();
-    const offsetX = btnRect.left - barRect.left - 6;
-    filterThumb.style.width = `${btnRect.width}px`;
-    filterThumb.style.transform = `translateX(${offsetX}px)`;
-  };
-
-  if (filterPills.length && serviceCards.length) {
-    const initActive = filterPills.find((b) => b.classList.contains('is-active')) || filterPills[0];
-    requestAnimationFrame(() => moveFilterThumb(initActive));
-    window.addEventListener('resize', () => {
-      const current = filterPills.find((b) => b.classList.contains('is-active'));
-      if (current) moveFilterThumb(current);
-    });
-
-    filterPills.forEach((pill) => {
-      pill.addEventListener('click', () => {
-        const chosen = pill.dataset.filter;
-        filterPills.forEach((btn) => {
-          const active = btn === pill;
-          btn.classList.toggle('is-active', active);
-          btn.setAttribute('aria-selected', String(active));
-        });
-        moveFilterThumb(pill);
-        const gridEl = document.getElementById('servicesGrid');
-        if (gridEl) gridEl.classList.toggle('is-filtered', chosen !== 'all');
-        serviceCards.forEach((card) => {
-          const match = chosen === 'all' || card.dataset.category === chosen;
-          card.classList.toggle('is-hidden', !match);
-        });
-      });
-    });
-  }
-
-  // 6. Interactive Security & Craft Inspector Tabs
+  // 5. Interactive Security & Craft Inspector Tabs
   const secTabs = Array.from(document.querySelectorAll('.sec-tab[data-sec-tab]'));
   if (secTabs.length) {
     secTabs.forEach((tab) => {
