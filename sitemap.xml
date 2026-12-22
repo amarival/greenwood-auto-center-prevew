@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://amarival.github.io/greenwood-auto-center-prevew/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://amarival.github.io/greenwood-auto-center-prevew/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://amarival.github.io/greenwood-auto-center-prevew/" />
+    <lastmod>2026-12-22</lastmod>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://amarival.github.io/greenwood-auto-center-prevew/contact.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://amarival.github.io/greenwood-auto-center-prevew/contact.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://amarival.github.io/greenwood-auto-center-prevew/contact.html" />
+    <lastmod>2026-12-22</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://amarival.github.io/greenwood-auto-center-prevew/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://amarival.github.io/greenwood-auto-center-prevew/privacy.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://amarival.github.io/greenwood-auto-center-prevew/privacy.html" />
+    <lastmod>2026-12-22</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://amarival.github.io/greenwood-auto-center-prevew/terms.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://amarival.github.io/greenwood-auto-center-prevew/terms.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://amarival.github.io/greenwood-auto-center-prevew/terms.html" />
+    <lastmod>2026-12-22</lastmod>
+    <priority>0.3</priority>
+  </url>
+</urlset>

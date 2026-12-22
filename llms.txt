@@ -1,0 +1,12 @@
+# Greenwood Auto Center
+
+> Sample custom website preview for Greenwood Auto Center—an automotive repair and service business website featuring 100% self-hosted local assets, built-in honeypots, spam blockers, and sturdy custom HTML/CSS/JS code. Real shop contact details, hours, services, and reviews are customized prior to final launch.
+
+## Pages
+- [Home Preview](https://amarival.github.io/greenwood-auto-center-prevew/): Overview, interactive service slots, security/code spotlight, reviews preview, FAQ, and live spam-blocker demo.
+- [Contact & Booking Preview](https://amarival.github.io/greenwood-auto-center-prevew/contact.html): Direct phone/email preview card, Google Maps & optional Calendar slots, and interactive honeypot inquiry form.
+- [Privacy Policy Preview](https://amarival.github.io/greenwood-auto-center-prevew/privacy.html): Draft PIPEDA/CASL-aligned privacy policy structure.
+- [Terms of Service Preview](https://amarival.github.io/greenwood-auto-center-prevew/terms.html): Draft website and automotive estimate terms structure.
+
+## Extended Reference
+- [Full Reference (`llms-full.txt`)](https://amarival.github.io/greenwood-auto-center-prevew/llms-full.txt)

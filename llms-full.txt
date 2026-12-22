@@ -1,0 +1,22 @@
+# Greenwood Auto Center — Complete Site Reference
+
+## Status
+This site is a custom-coded sample preview prepared for **Greenwood Auto Center** prior to receiving final verified business details (real phone number, email address, street address, hours, service descriptions, pricing, certifications, and real shop photos). No unverified contact details or fabricated customer reviews are published on this site.
+
+## Key Engineering & Security Features Included
+- **Honeypots & Spam Blockers:** Autofill-safe off-screen honeypot field (`company_website_trap`) combined with a minimum submit-time guard and interactive demonstration button; optional Cloudflare Turnstile support.
+- **Sturdy Custom Code:** Hand-coded semantic HTML5, modern responsive CSS3 (`min(1580px, 94vw)` full-bleed layout, WCAG 2.1 AA+ verified contrast), and zero inline JavaScript.
+- **100% Self-Hosted Assets:** Local `.woff2` fonts (`Space Grotesk` and `Plus Jakarta Sans`), compressed zero-people automotive images, and local vector `favicon.svg` with immutable caching headers in `_headers`.
+- **Cloudflare-Ready Security Headers (`_headers`):** `Content-Security-Policy`, `Strict-Transport-Security`, `X-Frame-Options: DENY`, `X-Content-Type-Options: nosniff`, `Referrer-Policy`, `Permissions-Policy`, `Cross-Origin-Opener-Policy: same-origin`, and `Cross-Origin-Resource-Policy: same-origin`.
+
+## Planned Customization Slots (Swapped With Real Shop Info at Launch)
+- Service categories (Brakes & Suspension, Diagnostics & Engine, Tires & Maintenance, Specialty/Fleet Care)
+- Verified shop phone number (one-tap mobile calling), business email, and operating hours
+- Verified street address with embedded Google Maps & one-tap mobile directions
+- Verified Google Business reviews & real shop photography
+
+## Pages
+- `https://amarival.github.io/greenwood-auto-center-prevew/` — Main Preview Homepage
+- `https://amarival.github.io/greenwood-auto-center-prevew/contact.html` — Contact & Booking Preview
+- `https://amarival.github.io/greenwood-auto-center-prevew/privacy.html` — Privacy Policy Preview
+- `https://amarival.github.io/greenwood-auto-center-prevew/terms.html` — Terms of Service Preview
